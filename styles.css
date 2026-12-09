@@ -1080,85 +1080,90 @@ a {
   color: var(--text-2);
 }
 
-/* Download */
+/* Download: a light panel, centred, with the install steps as a row underneath */
 
 .cta {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 64px;
-  align-items: center;
-  padding: 64px;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 64px 48px 48px;
+  border: 1px solid var(--line);
   border-radius: var(--r-panel);
-  background: var(--text);
-  color: #ffffff;
+  background: linear-gradient(to bottom, var(--tint), var(--bg) 70%);
+  box-shadow: var(--shadow-sm);
+}
+
+.cta__main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.cta__icon {
+  margin-bottom: 24px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px -8px rgb(67 56 202 / 0.45);
 }
 
 .cta h2 {
+  max-width: 560px;
   font-size: 36px;
 }
 
 .cta__main p {
-  margin: 16px 0 32px;
+  max-width: 480px;
+  margin: 12px 0 32px;
   font-size: 17px;
-  color: #b9bfcd;
-}
-
-.cta .btn--primary {
-  background: #ffffff;
-  color: var(--text);
-  box-shadow: none;
-}
-
-.cta .btn--primary:hover {
-  background: #e8eaf2;
+  color: var(--text-2);
 }
 
 .cta__main .cta__meta {
-  margin: 16px 0 0;
+  margin: 12px 0 0;
   font-family: var(--mono);
   font-size: 12px;
-  color: #8f97a8;
+  color: var(--muted);
 }
 
 .install {
   display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
-  margin: 0;
-  padding: 32px;
-  border: 1px solid rgb(255 255 255 / 0.1);
-  border-radius: var(--r-card);
-  background: rgb(255 255 255 / 0.04);
+  margin: 48px 0 0;
+  padding: 32px 0 0;
+  border-top: 1px solid var(--line);
   list-style: none;
 }
 
 .install li {
   display: flex;
+  flex-direction: column;
   gap: 12px;
-  font-size: 15px;
-  line-height: 24px;
-  color: #d3d7e1;
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--text-2);
 }
 
 .install__n {
-  flex: none;
   display: inline-grid;
   place-items: center;
-  width: 24px;
-  height: 24px;
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--line-strong);
   border-radius: 50%;
-  background: rgb(255 255 255 / 0.1);
-  font-size: 12px;
+  background: var(--bg);
+  font-size: 13px;
   font-weight: 600;
-  color: #ffffff;
+  color: var(--text);
 }
 
 .install code {
-  padding: 1px 6px;
+  padding: 1px 5px;
   border-radius: 6px;
-  background: rgb(255 255 255 / 0.1);
+  background: var(--tint);
   font-family: var(--mono);
-  font-size: 13px;
-  color: #ffffff;
+  font-size: 12px;
+  color: var(--text);
+  white-space: nowrap;
 }
 
 /* Footer */
@@ -1266,10 +1271,9 @@ a {
     border-bottom: 1px solid var(--line);
   }
 
-  .cta {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 40px;
-    padding: 48px;
+  .install {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
   }
 }
 
@@ -1359,12 +1363,22 @@ a {
   }
 
   .cta {
-    padding: 32px 24px;
+    padding: 40px 20px 32px;
     border-radius: 20px;
   }
 
   .install {
-    padding: 24px 20px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin-top: 40px;
+  }
+
+  .install li {
+    flex-direction: row;
+  }
+
+  .install__n {
+    flex: none;
   }
 
   .footer__note {
