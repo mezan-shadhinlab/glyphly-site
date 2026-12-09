@@ -1,0 +1,916 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Glyphly: bold and italic for your LinkedIn and X posts</title>
+    <meta
+      name="description"
+      content="Bold, italic, lists and 30 font styles inside LinkedIn, X, Threads, Facebook and more. Your text never leaves your browser."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta property="og:title" content="Glyphly: bold and italic for your LinkedIn and X posts" />
+    <meta
+      property="og:description"
+      content="Bold, italic, lists and 30 font styles inside LinkedIn, X, Threads, Facebook and more."
+    />
+    <meta property="og:image" content="assets/og.png" />
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="nav">
+      <div class="wrap nav__inner">
+        <a class="brand" href="#top" aria-label="Glyphly home">
+          <img src="assets/icon.png" width="24" height="24" alt="" />
+          <span>Glyphly</span>
+        </a>
+        <nav class="nav__links" aria-label="Sections">
+          <a href="#styles">Styles</a>
+          <a href="#features">Features</a>
+          <a href="#privacy">Privacy</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <!-- STORE_URL: replace href="#install" with the Chrome Web Store listing once it is live. -->
+        <a class="btn btn--primary btn--nav" href="#install">Add to Chrome</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="wrap hero__inner">
+          <h1>Bold and italic for your LinkedIn and X posts</h1>
+          <p class="lede">
+            Glyphly adds a style toolbar to the post box on LinkedIn, X, Threads and four more
+            sites. Select your words, pick one of 30 styles, and post.
+          </p>
+          <div class="actions">
+            <a class="btn btn--primary btn--hero" href="#install">Add to Chrome</a>
+            <a class="btn btn--secondary btn--hero" href="#demo-text">Try the demo</a>
+          </div>
+        </div>
+
+        <div class="wrap">
+          <figure class="window" aria-labelledby="demo-caption">
+            <div class="window__bar" aria-hidden="true">
+              <span class="window__dots"><i></i><i></i><i></i></span>
+              <span class="window__title">Start a post</span>
+              <span></span>
+            </div>
+            <div class="window__body">
+              <div class="composer">
+                <div class="composer__head">
+                  <span class="avatar" aria-hidden="true">AM</span>
+                  <span class="who">
+                    <span class="who__name">Alex Morgan</span>
+                    <span class="who__meta">Post to anyone</span>
+                  </span>
+                </div>
+
+                <div
+                  class="toolbar"
+                  role="toolbar"
+                  aria-label="Text styles"
+                  aria-controls="demo-text"
+                >
+                  <button
+                    type="button"
+                    class="tool"
+                    data-style="bold"
+                    aria-label="Bold (Ctrl+B)"
+                    title="Bold (Ctrl+B)"
+                  >
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                      <path
+                        d="M13 4H10C8.11438 4 7.17157 4 6.58579 4.58579C6 5.17157 6 6.11438 6 8V12H13C15.2091 12 17 10.2091 17 8C17 5.79086 15.2091 4 13 4Z"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="1.5"
+                      />
+                      <path
+                        d="M14 12H6V16C6 17.8856 6 18.8284 6.58579 19.4142C7.17157 20 8.11438 20 10 20H14C16.2091 20 18 18.2091 18 16C18 13.7909 16.2091 12 14 12Z"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="1.5"
+                      />
+                    </svg>
+                  </button>
+                  <button
+                    type="button"
+                    class="tool"
+                    data-style="italic"
+                    aria-label="Italic (Ctrl+I)"
+                    title="Italic (Ctrl+I)"
+                  >
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                      <path
+                        d="M10.6667 4H20"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-width="1.5"
+                      />
+                      <path
+                        d="M7.99872 20L15.9987 4"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-width="1.5"
+                      />
+                      <path
+                        d="M3.99872 20L13.3321 20"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-width="1.5"
+                      />
+                    </svg>
+                  </button>
+                  <button
+                    type="button"
+                    class="tool"
+                    data-mark="u"
+                    aria-label="Underline (Ctrl+U)"
+                    title="Underline (Ctrl+U)"
+                  >
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                      <path
+                        d="M5.5 3V11.5C5.5 15.0899 8.41015 18 12 18C15.5899 18 18.5 15.0899 18.5 11.5V3"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="1.5"
+                      />
+                      <path
+                        d="M3 21H21"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-width="1.5"
+                      />
+                    </svg>
+                  </button>
+                  <button
+                    type="button"
+                    class="tool"
+                    data-mark="s"
+                    aria-label="Strikethrough"
+                    title="Strikethrough"
+                  >
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                      <path
+                        d="M4 12H20"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="1.5"
+                      />
+                      <path
+                        d="M17.5 7.66667C17.5 5.08934 15.0376 3 12 3C8.96243 3 6.5 5.08934 6.5 7.66667C6.5 8.15279 6.55336 8.59783 6.6668 9M6 16.3333C6 18.9107 8.68629 21 12 21C15.3137 21 18 19.6667 18 16.3333C18 13.9404 16.9693 12.5782 14.9079 12"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-width="1.5"
+                      />
+                    </svg>
+                  </button>
+                  <span class="toolbar__sep" aria-hidden="true"></span>
+                  <div class="toolbar__fonts">
+                    <button
+                      type="button"
+                      class="chip"
+                      data-style="serifBold"
+                      aria-label="Serif bold"
+                    >
+                      𝐒𝐞𝐫𝐢𝐟
+                    </button>
+                    <button type="button" class="chip" data-style="boldScript" aria-label="Script">
+                      𝓢𝓬𝓻𝓲𝓹𝓽
+                    </button>
+                    <button type="button" class="chip" data-style="fraktur" aria-label="Fraktur">
+                      𝔉𝔯𝔞𝔨𝔱𝔲𝔯
+                    </button>
+                    <button
+                      type="button"
+                      class="chip"
+                      data-style="double"
+                      aria-label="Double-struck"
+                    >
+                      𝔻𝕠𝕦𝕓𝕝𝕖
+                    </button>
+                    <button type="button" class="chip" data-style="mono" aria-label="Monospace">
+                      𝙼𝚘𝚗𝚘
+                    </button>
+                    <button
+                      type="button"
+                      class="chip"
+                      data-style="smallCaps"
+                      aria-label="Small caps"
+                    >
+                      ꜱᴍᴀʟʟ ᴄᴀᴘꜱ
+                    </button>
+                    <button type="button" class="chip" data-style="bubble" aria-label="Bubble">
+                      Ⓑⓤⓑⓑⓛⓔ
+                    </button>
+                  </div>
+                  <button
+                    type="button"
+                    class="tool tool--end"
+                    data-clear
+                    aria-label="Clear formatting"
+                    title="Clear formatting"
+                  >
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                      <path
+                        d="M17 9L11 14.9996M17 15L11 9.00039"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="1.5"
+                      />
+                      <path
+                        d="M10.5714 4H15.0435C18.3228 4 19.9625 4 20.9812 5.02513C22 6.05025 22 7.70017 22 11V13C22 16.2998 22 17.9497 20.9812 18.9749C19.9625 20 18.3228 20 15.0435 20H10.5714C8.8646 20 8.01119 20 7.27677 19.6305C6.54235 19.261 6.03031 18.574 5.00621 17.2L4.26087 16.2C2.75362 14.1778 2 13.1667 2 12C2 10.8333 2.75362 9.82222 4.26087 7.8L5.00621 6.8C6.0303 5.42601 6.54235 4.73901 7.27677 4.3695C8.01119 4 8.8646 4 10.5714 4Z"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="1.5"
+                      />
+                    </svg>
+                  </button>
+                </div>
+
+                <label class="sr-only" for="demo-text">Try Glyphly: post text</label>
+                <textarea id="demo-text" class="composer__text" rows="8" spellcheck="false">
+3 lessons from my first startup:
+
+Ship early.
+Talk to users.
+Hire slowly.
+
+Which one did you learn the hard way?</textarea>
+
+                <div class="composer__foot">
+                  <span class="count" id="demo-count" aria-live="polite">0 / 3,000</span>
+                  <button type="button" class="btn btn--secondary btn--small" id="demo-copy">
+                    Copy text
+                  </button>
+                </div>
+              </div>
+
+              <div class="feed" aria-label="How the post looks in the feed">
+                <p class="feed__label">In the feed</p>
+                <div class="feed__card">
+                  <div class="composer__head">
+                    <span class="avatar" aria-hidden="true">AM</span>
+                    <span class="who">
+                      <span class="who__name">Alex Morgan</span>
+                      <span class="who__meta">Product designer, now</span>
+                    </span>
+                  </div>
+                  <p class="feed__text" id="feed-text"></p>
+                  <div class="feed__actions" aria-hidden="true">
+                    <span>Like</span><span>Comment</span><span>Repost</span>
+                  </div>
+                </div>
+                <p class="feed__note">
+                  LinkedIn shows the first three lines, then cuts the rest behind “…more”. Put the
+                  line that matters up top.
+                </p>
+              </div>
+            </div>
+          </figure>
+          <p id="demo-caption" class="caption">
+            A working demo. Select some words in the post box, then pick a style
+          </p>
+        </div>
+      </section>
+
+      <section class="sites" aria-label="Supported sites">
+        <div class="wrap">
+          <p>
+            Works in the post box on
+            <span>LinkedIn</span>, <span>X</span>, <span>Threads</span>, <span>Facebook</span>,
+            <span>Bluesky</span>, <span>YouTube</span> and <span>Pinterest</span>
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="styles" aria-labelledby="styles-title">
+        <div class="wrap split">
+          <div class="split__text">
+            <h2 id="styles-title">30 styles, made of Unicode letters</h2>
+            <p>
+              Each style swaps your letters for their Unicode twins, like 𝗦 at U+1D5E6 for a bold S.
+              That is why they look the same in the feed, in comments and on phones, with nothing to
+              install for the people reading.
+            </p>
+          </div>
+          <ul class="spec">
+            <li>
+              <span class="spec__name">Bold</span
+              ><span class="spec__sample" aria-hidden="true">𝗦𝗵𝗶𝗽 𝗲𝗮𝗿𝗹𝘆</span
+              ><span class="spec__cp">U+1D5E6</span>
+            </li>
+            <li>
+              <span class="spec__name">Italic</span
+              ><span class="spec__sample" aria-hidden="true">𝘚𝘩𝘪𝘱 𝘦𝘢𝘳𝘭𝘺</span
+              ><span class="spec__cp">U+1D61A</span>
+            </li>
+            <li>
+              <span class="spec__name">Bold italic</span
+              ><span class="spec__sample" aria-hidden="true">𝙎𝙝𝙞𝙥 𝙚𝙖𝙧𝙡𝙮</span
+              ><span class="spec__cp">U+1D64E</span>
+            </li>
+            <li>
+              <span class="spec__name">Serif bold</span
+              ><span class="spec__sample" aria-hidden="true">𝐒𝐡𝐢𝐩 𝐞𝐚𝐫𝐥𝐲</span
+              ><span class="spec__cp">U+1D412</span>
+            </li>
+            <li>
+              <span class="spec__name">Script</span
+              ><span class="spec__sample" aria-hidden="true">𝓢𝓱𝓲𝓹 𝓮𝓪𝓻𝓵𝔂</span
+              ><span class="spec__cp">U+1D4E2</span>
+            </li>
+            <li>
+              <span class="spec__name">Fraktur</span
+              ><span class="spec__sample" aria-hidden="true">𝔖𝔥𝔦𝔭 𝔢𝔞𝔯𝔩𝔶</span
+              ><span class="spec__cp">U+1D516</span>
+            </li>
+            <li>
+              <span class="spec__name">Double-struck</span
+              ><span class="spec__sample" aria-hidden="true">𝕊𝕙𝕚𝕡 𝕖𝕒𝕣𝕝𝕪</span
+              ><span class="spec__cp">U+1D54A</span>
+            </li>
+            <li>
+              <span class="spec__name">Monospace</span
+              ><span class="spec__sample" aria-hidden="true">𝚂𝚑𝚒𝚙 𝚎𝚊𝚛𝚕𝚢</span
+              ><span class="spec__cp">U+1D682</span>
+            </li>
+            <li>
+              <span class="spec__name">Small caps</span
+              ><span class="spec__sample" aria-hidden="true">ꜱʜɪᴘ ᴇᴀʀʟʏ</span
+              ><span class="spec__cp">U+A731</span>
+            </li>
+            <li>
+              <span class="spec__name">Bubble</span
+              ><span class="spec__sample" aria-hidden="true">Ⓢⓗⓘⓟ ⓔⓐⓡⓛⓨ</span
+              ><span class="spec__cp">U+24C8</span>
+            </li>
+            <li>
+              <span class="spec__name">Wide</span
+              ><span class="spec__sample" aria-hidden="true">Ｓｈｉｐ ｅａｒｌｙ</span
+              ><span class="spec__cp">U+FF33</span>
+            </li>
+            <li>
+              <span class="spec__name">Underline</span
+              ><span class="spec__sample" aria-hidden="true">S̲h̲i̲p̲ e̲a̲r̲l̲y̲</span
+              ><span class="spec__cp">U+0332</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section--raised" id="features" aria-labelledby="features-title">
+        <div class="wrap">
+          <h2 id="features-title" class="section__title">Check the post before you publish it</h2>
+
+          <article class="feature">
+            <div class="feature__text">
+              <h3>See it the way the feed will</h3>
+              <p>
+                Preview posts and comments for LinkedIn, X, Threads, Facebook and Bluesky, on
+                desktop or on a phone. You see exactly where “…more” cuts your text.
+              </p>
+            </div>
+            <div class="shot">
+              <img
+                src="assets/feed-preview.webp"
+                width="1360"
+                height="1010"
+                loading="lazy"
+                alt="Glyphly preview showing a LinkedIn comment cut off with …more, and a hook check bar that says Ready to post."
+              />
+            </div>
+          </article>
+
+          <article class="feature feature--flip">
+            <div class="feature__text">
+              <h3>Know if your first line will land</h3>
+              <p>
+                Hook check grades your opening against seven rules, like keeping it under 60
+                characters and putting hashtags after the cut. Click a rule to see the words it
+                means.
+              </p>
+            </div>
+            <div class="shot">
+              <img
+                src="assets/hook-check.webp"
+                width="1360"
+                height="1010"
+                loading="lazy"
+                alt="Hook check scoring a post 2 of 7, listing rules such as Opening line should be under 60 characters."
+              />
+            </div>
+          </article>
+
+          <article class="feature">
+            <div class="feature__text">
+              <h3>Keep drafts until they are ready</h3>
+              <p>
+                Save drafts with folders, tags and a “Ready to post” status. Save posts you like
+                from your LinkedIn feed, and export everything to a file when you want.
+              </p>
+            </div>
+            <div class="shot">
+              <img
+                src="assets/drafts.webp"
+                width="1360"
+                height="1010"
+                loading="lazy"
+                alt="Glyphly library with three drafts, each with a folder and hashtag tags."
+              />
+            </div>
+          </article>
+
+          <div class="also">
+            <h3>Also in the toolbar</h3>
+            <ul class="also__list">
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                  <path
+                    d="M14.5 7H9.5C6.21252 7 4.56878 7 3.46243 7.90796C3.25989 8.07418 3.07418 8.25989 2.90796 8.46243C2 9.56878 2 11.2125 2 14.5C2 17.7875 2 19.4312 2.90796 20.5376C3.07418 20.7401 3.25989 20.9258 3.46243 21.092C4.56878 22 6.21252 22 9.5 22H14.5C17.7875 22 19.4312 22 20.5376 21.092C20.7401 20.9258 20.9258 20.7401 21.092 20.5376C22 19.4312 22 17.7875 22 14.5C22 11.2125 22 9.56878 21.092 8.46243C20.9258 8.25989 20.7401 8.07418 20.5376 7.90796C19.4312 7 17.7875 7 14.5 7Z"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M12 7V5C12 4.44772 12.4477 4 13 4C13.5523 4 14 3.55228 14 3V2"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M7 12L8 12M11.5 12L12.5 12M16 12L17 12M7 17L17 17"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                  />
+                </svg>
+                <span>
+                  <strong>Shortcuts</strong>
+                  <span
+                    ><kbd>Ctrl</kbd> <kbd>B</kbd>, <kbd>Ctrl</kbd> <kbd>I</kbd> and <kbd>Ctrl</kbd>
+                    <kbd>U</kbd> in the site’s own post box</span
+                  >
+                </span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                  <path
+                    d="M8 5.5L20 5.5M8 12.5L20 12.5M8 19.5L20 19.5"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M4.25 5.5h.01M4.25 12.5h.01M4.25 19.5h.01"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-width="2"
+                  />
+                </svg>
+                <span>
+                  <strong>Lists</strong>
+                  <span>Bullet, numbered, checkbox, arrow and emoji lists</span>
+                </span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                  <path
+                    d="M19.502 13.0005H10.502"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M17.502 10.0005C17.502 10.0005 20.5019 12.21 20.502 13.0005C20.502 13.7911 17.502 16.0005 17.502 16.0005"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M13.998 2.00049H8.99805C8.16962 2.00049 7.49805 2.67206 7.49805 3.50049C7.49805 4.32892 8.16962 5.00049 8.99805 5.00049H13.998C14.8265 5.00049 15.498 4.32892 15.498 3.50049C15.498 2.67206 14.8265 2.00049 13.998 2.00049Z"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M15.4981 3.50049C17.0515 3.5473 17.9781 3.72056 18.6194 4.36185C19.1913 4.93377 19.391 5.73255 19.4607 7.00049M7.49795 3.50049C5.94456 3.5473 5.01802 3.72056 4.37673 4.36184C3.49805 5.24053 3.49805 6.65474 3.49806 9.48318L3.49805 16C3.49805 18.8284 3.49806 20.2426 4.37674 21.1213C5.25541 22 6.66963 22 9.49805 22L13.498 22C16.3265 22 17.7407 22 18.6194 21.1213C19.1092 20.6315 19.3259 19.9753 19.4219 19.0005"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                  />
+                </svg>
+                <span>
+                  <strong>Smart paste</strong>
+                  <span>Paste from Google Docs, Word or Notion and keep the bold and italic</span>
+                </span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="10"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M8 15C8.91212 16.2144 10.3643 17 12 17C13.6357 17 15.0879 16.2144 16 15"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M8.375 8.75h.01M15.625 8.75h.01"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-width="2"
+                  />
+                </svg>
+                <span>
+                  <strong>Symbols and emoji</strong>
+                  <span>Search symbols, emoji and kaomoji, with your recent ones first</span>
+                </span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                  <path
+                    d="M12 21C7.75736 21 5.63604 21 4.31802 19.682C3 18.364 3 16.2426 3 12C3 7.75736 3 5.63604 4.31802 4.31802C5.63604 3 7.75736 3 12 3C16.2426 3 18.364 3 19.682 4.31802C21 5.63604 21 7.75736 21 12C21 16.2426 21 18.364 19.682 19.682C18.364 21 16.2426 21 12 21Z"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M8 17V10M12 17L12 7M16 17V13"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                  />
+                </svg>
+                <span>
+                  <strong>Post insights</strong>
+                  <span>Length, reading time, hashtags and readability tips</span>
+                </span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                  <path
+                    d="M3.89124 3.89124C5.28249 2.5 7.52166 2.5 12 2.5C16.4783 2.5 18.7175 2.5 20.1088 3.89124C21.5 5.28249 21.5 7.52166 21.5 12C21.5 16.4783 21.5 18.7175 20.1088 20.1088C18.7175 21.5 16.4783 21.5 12 21.5C7.52166 21.5 5.28249 21.5 3.89124 20.1088C2.5 18.7175 2.5 16.4783 2.5 12C2.5 7.52166 2.5 5.28249 3.89124 3.89124Z"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                  />
+                  <path d="M15 2.5L15 21.5" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+                <span>
+                  <strong>Side panel</strong>
+                  <span>An editor that stays open while you browse, light or dark</span>
+                </span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="how" aria-labelledby="how-title">
+        <div class="wrap">
+          <h2 id="how-title" class="section__title">Set up in under a minute</h2>
+          <ol class="steps">
+            <li>
+              <span class="steps__n">1</span>
+              <h3>Add Glyphly to your browser</h3>
+              <p>Chrome, Edge and Brave. There is no account to create.</p>
+            </li>
+            <li>
+              <span class="steps__n">2</span>
+              <h3>Start a post</h3>
+              <p>
+                Open the post or comment box on a supported site. The toolbar sits on top of it.
+              </p>
+            </li>
+            <li>
+              <span class="steps__n">3</span>
+              <h3>Select and style</h3>
+              <p>Highlight your words and pick a style, or press Ctrl+B. Then post as usual.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section--raised" id="privacy" aria-labelledby="privacy-title">
+        <div class="wrap split split--top">
+          <div class="split__text">
+            <h2 id="privacy-title">Your posts stay in your browser</h2>
+            <p>
+              Drafts, saved posts and settings are stored on your device. Glyphly only runs on the
+              seven sites it supports, and nothing you write is sent anywhere.
+            </p>
+          </div>
+          <dl class="facts">
+            <div>
+              <dt>No servers</dt>
+              <dd>Styling happens inside the extension</dd>
+            </div>
+            <div>
+              <dt>No account</dt>
+              <dd>Install it and start writing</dd>
+            </div>
+            <div>
+              <dt>No analytics</dt>
+              <dd>Nothing tracks what you do or write</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <div class="wrap split split--top">
+          <h2 id="faq-title">Questions</h2>
+          <div class="faq">
+            <details>
+              <summary>Will my followers see the styles on their phones?</summary>
+              <p>
+                Yes. Styles are Unicode characters, so they show up anywhere text does: phones,
+                apps, notifications and email. Nobody needs Glyphly to see them.
+              </p>
+            </details>
+            <details>
+              <summary>Which browsers does it work in?</summary>
+              <p>
+                Chrome, Edge and Brave on desktop. You can also write in Glyphly’s own editor and
+                copy the result into any site or app.
+              </p>
+            </details>
+            <details>
+              <summary>Is styled text bad for accessibility?</summary>
+              <p>
+                Screen readers may read styled letters one by one. Use styles for a few words of
+                emphasis, not whole posts. Glyphly warns you when a post is heavily styled.
+              </p>
+            </details>
+            <details>
+              <summary>Can Glyphly read my posts?</summary>
+              <p>
+                Only on your own device, to apply the style you pick. Glyphly has no servers, so
+                there is nowhere for your text to go.
+              </p>
+            </details>
+            <details>
+              <summary>Something doesn’t work on a site. What should I do?</summary>
+              <p>
+                Reload the page first. Sites change their editors often, and support for X,
+                Facebook, Threads, Bluesky, YouTube and Pinterest is still in beta. If it keeps
+                happening, tell us and we will fix it.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--end" id="install" aria-labelledby="install-title">
+        <div class="wrap">
+          <div class="cta">
+            <h2 id="install-title">Style your next post where you write it</h2>
+            <p>Free to install. The toolbar appears the next time you open a post box.</p>
+            <div class="actions">
+              <!-- STORE_URL: Chrome Web Store and Edge Add-ons links go here once the listings are live. -->
+              <a class="btn btn--primary btn--hero" href="#install">Add to Chrome</a>
+              <a class="btn btn--secondary btn--hero" href="#install">Get it for Edge</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer__inner">
+        <a class="brand" href="#top">
+          <img src="assets/icon.png" width="20" height="20" alt="" />
+          <span>Glyphly</span>
+        </a>
+        <nav class="footer__links" aria-label="Legal">
+          <a href="privacy.html">Privacy policy</a>
+          <a href="terms.html">Terms</a>
+        </nav>
+        <p class="footer__note">
+          Not affiliated with LinkedIn, X, Meta, Bluesky, Google or Pinterest
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      (() => {
+        const range = (upper, lower, digits, holes = {}) => {
+          const m = new Map();
+          for (let i = 0; i < 26; i++) {
+            const U = String.fromCharCode(65 + i);
+            const L = String.fromCharCode(97 + i);
+            if (upper) m.set(U, String.fromCodePoint(holes[U] ?? upper + i));
+            if (lower) m.set(L, String.fromCodePoint(holes[L] ?? lower + i));
+          }
+          if (digits)
+            for (let i = 0; i < 10; i++) m.set(String(i), String.fromCodePoint(digits + i));
+          return m;
+        };
+        const smallCaps = () => {
+          const letters = Array.from('ᴀʙᴄᴅᴇꜰɢʜɪᴊᴋʟᴍɴᴏᴘꞯʀꜱᴛᴜᴠᴡxʏᴢ');
+          const m = new Map();
+          letters.forEach((c, i) => {
+            m.set(String.fromCharCode(97 + i), c);
+            m.set(String.fromCharCode(65 + i), c);
+          });
+          return m;
+        };
+        const bubble = () => {
+          const m = range(0x24b6, 0x24d0);
+          m.set('0', '⓪');
+          for (let i = 1; i < 10; i++) m.set(String(i), String.fromCodePoint(0x245f + i));
+          return m;
+        };
+        const STYLES = {
+          bold: range(0x1d5d4, 0x1d5ee, 0x1d7ec),
+          italic: range(0x1d608, 0x1d622),
+          serifBold: range(0x1d400, 0x1d41a, 0x1d7ce),
+          boldScript: range(0x1d4d0, 0x1d4ea),
+          fraktur: range(0x1d504, 0x1d51e, 0, {
+            C: 0x212d,
+            H: 0x210c,
+            I: 0x2111,
+            R: 0x211c,
+            Z: 0x2128,
+          }),
+          double: range(0x1d538, 0x1d552, 0x1d7d8, {
+            C: 0x2102,
+            H: 0x210d,
+            N: 0x2115,
+            P: 0x2119,
+            Q: 0x211a,
+            R: 0x211d,
+            Z: 0x2124,
+          }),
+          mono: range(0x1d670, 0x1d68a, 0x1d7f6),
+          smallCaps: smallCaps(),
+          bubble: bubble(),
+        };
+        // Styled letter → plain letter. Small caps map back to lowercase.
+        const PLAIN = new Map();
+        for (const map of Object.values(STYLES)) {
+          for (const [plain, styled] of map) if (!PLAIN.has(styled)) PLAIN.set(styled, plain);
+        }
+        const MARKS = { u: '̲', s: '̶' };
+        const isMark = (c) => c === MARKS.u || c === MARKS.s;
+        const toPlain = (c) => PLAIN.get(c) ?? c;
+
+        const restyle = (text, styleId) => {
+          const map = styleId ? STYLES[styleId] : null;
+          const chars = Array.from(text);
+          const letters = chars.filter((c) => !isMark(c) && map?.has(toPlain(c)));
+          const already =
+            map && letters.length > 0 && letters.every((c) => map.get(toPlain(c)) === c);
+          return chars
+            .map((c) => {
+              if (isMark(c)) return c;
+              const p = toPlain(c);
+              return map && !already ? (map.get(p) ?? p) : p;
+            })
+            .join('');
+        };
+        const toggleMark = (text, mark) => {
+          // Group each letter with the marks that follow it.
+          const clusters = [];
+          for (const c of Array.from(text)) {
+            if (isMark(c) && clusters.length) clusters[clusters.length - 1].marks.push(c);
+            else clusters.push({ base: c, marks: [] });
+          }
+          const eligible = clusters.filter((k) => k.base.trim());
+          const allMarked = eligible.length > 0 && eligible.every((k) => k.marks.includes(mark));
+          for (const k of eligible) {
+            k.marks = k.marks.filter((m) => m !== mark);
+            if (!allMarked) k.marks.push(mark);
+          }
+          return clusters.map((k) => k.base + k.marks.join('')).join('');
+        };
+
+        const area = document.getElementById('demo-text');
+        const count = document.getElementById('demo-count');
+        const copy = document.getElementById('demo-copy');
+        const feed = document.getElementById('feed-text');
+        const updateCount = () => {
+          count.textContent = `${area.value.length.toLocaleString('en-US')} / 3,000`;
+          // The feed shows the first three lines, then cuts with "…more".
+          const lines = area.value.split('\n');
+          const shown = lines.slice(0, 3).join('\n');
+          feed.textContent = shown;
+          if (lines.length > 3) {
+            const more = document.createElement('span');
+            more.className = 'feed__more';
+            more.textContent = '…more';
+            feed.append(' ', more);
+          }
+        };
+
+        const selectedRange = () => {
+          let { selectionStart: s, selectionEnd: e } = area;
+          if (s === e) {
+            // Nothing selected: style the line the cursor is on.
+            s = area.value.lastIndexOf('\n', s - 1) + 1;
+            const nl = area.value.indexOf('\n', e);
+            e = nl === -1 ? area.value.length : nl;
+          }
+          return [s, e];
+        };
+        const replace = (fn) => {
+          const [s, e] = selectedRange();
+          const next = fn(area.value.slice(s, e));
+          area.focus();
+          area.setRangeText(next, s, e, 'select');
+          updateCount();
+        };
+
+        document
+          .querySelectorAll('[data-style]')
+          .forEach((btn) =>
+            btn.addEventListener('click', () => replace((t) => restyle(t, btn.dataset.style))),
+          );
+        document
+          .querySelectorAll('[data-mark]')
+          .forEach((btn) =>
+            btn.addEventListener('click', () =>
+              replace((t) => toggleMark(t, MARKS[btn.dataset.mark])),
+            ),
+          );
+        document
+          .querySelector('[data-clear]')
+          .addEventListener('click', () => replace((t) => restyle(t, null).replace(/[̶̲]/g, '')));
+
+        area.addEventListener('keydown', (ev) => {
+          if (!(ev.ctrlKey || ev.metaKey) || ev.altKey || ev.shiftKey) return;
+          const key = ev.key.toLowerCase();
+          if (key === 'b' || key === 'i') {
+            ev.preventDefault();
+            replace((t) => restyle(t, key === 'b' ? 'bold' : 'italic'));
+          } else if (key === 'u') {
+            ev.preventDefault();
+            replace((t) => toggleMark(t, MARKS.u));
+          }
+        });
+        area.addEventListener('input', updateCount);
+
+        copy.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(area.value);
+            copy.textContent = 'Copied';
+          } catch {
+            area.select();
+            copy.textContent = 'Press Ctrl+C to copy';
+          }
+          setTimeout(() => (copy.textContent = 'Copy text'), 1800);
+        });
+
+        // One moment on load: the first line turns bold, the way it would in the post box.
+        const firstLine = area.value.indexOf(':');
+        const boldBtn = document.querySelector('.tool[data-style="bold"]');
+        const showBold = () => {
+          area.value =
+            restyle(area.value.slice(0, firstLine), 'bold') + area.value.slice(firstLine);
+          updateCount();
+        };
+        updateCount();
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          showBold();
+        } else {
+          setTimeout(() => {
+            if (document.activeElement === area) return;
+            boldBtn.classList.add('is-pressed');
+            showBold();
+            area.classList.add('is-flash');
+            setTimeout(() => boldBtn.classList.remove('is-pressed'), 700);
+          }, 900);
+        }
+      })();
+    </script>
+  </body>
+</html>
