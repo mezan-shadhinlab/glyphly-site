@@ -58,7 +58,8 @@
           <div class="actions enter" style="--d: 160ms">
             <a
               class="btn btn--primary btn--lg"
-              href="https://github.com/mezan-shadhinlab/glyphly-site/tree/main/downloads"
+              href="downloads/glyphly-latest.zip"
+              download
               data-download
               ><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
                 <path
@@ -1364,7 +1365,8 @@ Which one did you learn the hard way?</textarea>
               <p>Free for Chrome, Edge and Brave on desktop. This is always the newest build.</p>
               <a
                 class="btn btn--primary btn--lg"
-                href="https://github.com/mezan-shadhinlab/glyphly-site/tree/main/downloads"
+                href="downloads/glyphly-latest.zip"
+                download
                 data-download
                 ><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
                   <path
@@ -1872,9 +1874,9 @@ Which one did you learn the hard way?</textarea>
           const res = await fetch('downloads/latest.json', { cache: 'no-cache' });
           if (!res.ok) return;
           const latest = await res.json();
-          const href = `downloads/${latest.file}`;
+          // The link stays on the stable glyphly-latest.zip, which always exists, so a cached
+          // latest.json can never point at a missing file. Only the saved name is versioned.
           for (const a of document.querySelectorAll('[data-download]')) {
-            a.href = href;
             a.setAttribute('download', latest.file);
           }
           const built = new Date(`${latest.built}T00:00:00Z`).toLocaleDateString('en-GB', {
@@ -1888,7 +1890,7 @@ Which one did you learn the hard way?</textarea>
           meta.textContent = `Version ${latest.version}, built ${built}, ${mb} MB zip`;
           meta.hidden = false;
         } catch {
-          // Offline or opened from a file: the button falls back to the downloads folder on GitHub.
+          // Offline or opened from a file: the button still downloads glyphly-latest.zip.
         }
       })();
 
