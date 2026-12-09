@@ -34,8 +34,7 @@
           <a href="#privacy">Privacy</a>
           <a href="#faq">FAQ</a>
         </nav>
-        <!-- STORE_URL: replace href="#install" with the Chrome Web Store listing once it is live. -->
-        <a class="btn btn--primary btn--nav" href="#install">Add to Chrome</a>
+        <a class="btn btn--primary btn--nav" href="#install">Download</a>
       </div>
     </header>
 
@@ -48,7 +47,12 @@
             sites. Select your words, pick one of 30 styles, and post.
           </p>
           <div class="actions">
-            <a class="btn btn--primary btn--hero" href="#install">Add to Chrome</a>
+            <a
+              class="btn btn--primary btn--hero"
+              href="https://github.com/mezan-shadhinlab/glyphly-site/tree/main/downloads"
+              data-download
+              >Download the extension</a
+            >
             <a class="btn btn--secondary btn--hero" href="#demo-text">Try the demo</a>
           </div>
         </div>
@@ -61,161 +65,324 @@
               <span></span>
             </div>
             <div class="window__body">
-              <div class="composer">
-                <div class="composer__head">
-                  <span class="avatar" aria-hidden="true">AM</span>
-                  <span class="who">
-                    <span class="who__name">Alex Morgan</span>
-                    <span class="who__meta">Post to anyone</span>
+              <div class="li-compose">
+                <div class="li-compose__head">
+                  <span class="li-avatar li-avatar--photo" aria-hidden="true"></span>
+                  <span class="li-compose__who">
+                    <span class="li-compose__name">Alex Morgan</span>
+                    <span class="li-compose__audience">Post to Anyone</span>
                   </span>
                 </div>
 
                 <div
-                  class="toolbar"
+                  class="gt"
                   role="toolbar"
-                  aria-label="Text styles"
+                  aria-label="Glyphly text styles"
                   aria-controls="demo-text"
                 >
-                  <button
-                    type="button"
-                    class="tool"
-                    data-style="bold"
-                    aria-label="Bold (Ctrl+B)"
-                    title="Bold (Ctrl+B)"
-                  >
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
-                      <path
-                        d="M13 4H10C8.11438 4 7.17157 4 6.58579 4.58579C6 5.17157 6 6.11438 6 8V12H13C15.2091 12 17 10.2091 17 8C17 5.79086 15.2091 4 13 4Z"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="1.5"
-                      />
-                      <path
-                        d="M14 12H6V16C6 17.8856 6 18.8284 6.58579 19.4142C7.17157 20 8.11438 20 10 20H14C16.2091 20 18 18.2091 18 16C18 13.7909 16.2091 12 14 12Z"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="1.5"
-                      />
-                    </svg>
-                  </button>
-                  <button
-                    type="button"
-                    class="tool"
-                    data-style="italic"
-                    aria-label="Italic (Ctrl+I)"
-                    title="Italic (Ctrl+I)"
-                  >
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
-                      <path
-                        d="M10.6667 4H20"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-width="1.5"
-                      />
-                      <path
-                        d="M7.99872 20L15.9987 4"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-width="1.5"
-                      />
-                      <path
-                        d="M3.99872 20L13.3321 20"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-width="1.5"
-                      />
-                    </svg>
-                  </button>
-                  <button
-                    type="button"
-                    class="tool"
-                    data-mark="u"
-                    aria-label="Underline (Ctrl+U)"
-                    title="Underline (Ctrl+U)"
-                  >
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
-                      <path
-                        d="M5.5 3V11.5C5.5 15.0899 8.41015 18 12 18C15.5899 18 18.5 15.0899 18.5 11.5V3"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="1.5"
-                      />
-                      <path
-                        d="M3 21H21"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-width="1.5"
-                      />
-                    </svg>
-                  </button>
-                  <button
-                    type="button"
-                    class="tool"
-                    data-mark="s"
-                    aria-label="Strikethrough"
-                    title="Strikethrough"
-                  >
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
-                      <path
-                        d="M4 12H20"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="1.5"
-                      />
-                      <path
-                        d="M17.5 7.66667C17.5 5.08934 15.0376 3 12 3C8.96243 3 6.5 5.08934 6.5 7.66667C6.5 8.15279 6.55336 8.59783 6.6668 9M6 16.3333C6 18.9107 8.68629 21 12 21C15.3137 21 18 19.6667 18 16.3333C18 13.9404 16.9693 12.5782 14.9079 12"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-width="1.5"
-                      />
-                    </svg>
-                  </button>
-                  <span class="toolbar__sep" aria-hidden="true"></span>
-                  <div class="toolbar__fonts">
+                  <div class="gt__group">
+                    <span class="gt__split">
+                      <button
+                        type="button"
+                        class="gt__btn"
+                        data-split="bold"
+                        aria-label="Bold (Ctrl+B)"
+                        title="Bold (Ctrl+B)"
+                      >
+                        <svg
+                          viewBox="0 0 24 24"
+                          width="18"
+                          height="18"
+                          fill="none"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M13 4H10C8.11438 4 7.17157 4 6.58579 4.58579C6 5.17157 6 6.11438 6 8V12H13C15.2091 12 17 10.2091 17 8C17 5.79086 15.2091 4 13 4Z"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="1.5"
+                          />
+                          <path
+                            d="M14 12H6V16C6 17.8856 6 18.8284 6.58579 19.4142C7.17157 20 8.11438 20 10 20H14C16.2091 20 18 18.2091 18 16C18 13.7909 16.2091 12 14 12Z"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="1.5"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        type="button"
+                        class="gt__chev"
+                        data-menu="variant-bold"
+                        aria-label="More bold styles"
+                        aria-haspopup="menu"
+                        aria-expanded="false"
+                      >
+                        <svg
+                          viewBox="0 0 24 24"
+                          width="14"
+                          height="14"
+                          fill="none"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M18 9C18 9 13.58 15 12 15C10.42 15 6 9 6 9"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="1.5"
+                          />
+                        </svg>
+                      </button>
+                    </span>
+                    <span class="gt__split">
+                      <button
+                        type="button"
+                        class="gt__btn"
+                        data-split="italic"
+                        aria-label="Italic (Ctrl+I)"
+                        title="Italic (Ctrl+I)"
+                      >
+                        <svg
+                          viewBox="0 0 24 24"
+                          width="18"
+                          height="18"
+                          fill="none"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M10.6667 4H20M7.99872 20L15.9987 4M3.99872 20L13.3321 20"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-width="1.5"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        type="button"
+                        class="gt__chev"
+                        data-menu="variant-italic"
+                        aria-label="More italic styles"
+                        aria-haspopup="menu"
+                        aria-expanded="false"
+                      >
+                        <svg
+                          viewBox="0 0 24 24"
+                          width="14"
+                          height="14"
+                          fill="none"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M18 9C18 9 13.58 15 12 15C10.42 15 6 9 6 9"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="1.5"
+                          />
+                        </svg>
+                      </button>
+                    </span>
+                    <span class="gt__split">
+                      <button
+                        type="button"
+                        class="gt__btn"
+                        data-split="boldItalic"
+                        aria-label="Bold italic"
+                        title="Bold italic"
+                      >
+                        <svg
+                          viewBox="0 0 24 24"
+                          width="18"
+                          height="18"
+                          fill="none"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M10.6667 4H20M7.99872 20L15.9987 4M3.99872 20L13.3321 20"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-width="2.75"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        type="button"
+                        class="gt__chev"
+                        data-menu="variant-boldItalic"
+                        aria-label="More bold italic styles"
+                        aria-haspopup="menu"
+                        aria-expanded="false"
+                      >
+                        <svg
+                          viewBox="0 0 24 24"
+                          width="14"
+                          height="14"
+                          fill="none"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M18 9C18 9 13.58 15 12 15C10.42 15 6 9 6 9"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="1.5"
+                          />
+                        </svg>
+                      </button>
+                    </span>
                     <button
                       type="button"
-                      class="chip"
-                      data-style="serifBold"
-                      aria-label="Serif bold"
+                      class="gt__btn"
+                      data-mark="u"
+                      aria-label="Underline (Ctrl+U)"
+                      title="Underline (Ctrl+U)"
                     >
-                      𝐒𝐞𝐫𝐢𝐟
-                    </button>
-                    <button type="button" class="chip" data-style="boldScript" aria-label="Script">
-                      𝓢𝓬𝓻𝓲𝓹𝓽
-                    </button>
-                    <button type="button" class="chip" data-style="fraktur" aria-label="Fraktur">
-                      𝔉𝔯𝔞𝔨𝔱𝔲𝔯
+                      <svg
+                        viewBox="0 0 24 24"
+                        width="18"
+                        height="18"
+                        fill="none"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M5.5 3V11.5C5.5 15.0899 8.41015 18 12 18C15.5899 18 18.5 15.0899 18.5 11.5V3"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="1.5"
+                        />
+                        <path
+                          d="M3 21H21"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-width="1.5"
+                        />
+                      </svg>
                     </button>
                     <button
                       type="button"
-                      class="chip"
-                      data-style="double"
-                      aria-label="Double-struck"
+                      class="gt__btn"
+                      data-mark="s"
+                      aria-label="Strikethrough"
+                      title="Strikethrough"
                     >
-                      𝔻𝕠𝕦𝕓𝕝𝕖
-                    </button>
-                    <button type="button" class="chip" data-style="mono" aria-label="Monospace">
-                      𝙼𝚘𝚗𝚘
-                    </button>
-                    <button
-                      type="button"
-                      class="chip"
-                      data-style="smallCaps"
-                      aria-label="Small caps"
-                    >
-                      ꜱᴍᴀʟʟ ᴄᴀᴘꜱ
-                    </button>
-                    <button type="button" class="chip" data-style="bubble" aria-label="Bubble">
-                      Ⓑⓤⓑⓑⓛⓔ
+                      <svg
+                        viewBox="0 0 24 24"
+                        width="18"
+                        height="18"
+                        fill="none"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M4 12H20"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="1.5"
+                        />
+                        <path
+                          d="M17.5 7.66667C17.5 5.08934 15.0376 3 12 3C8.96243 3 6.5 5.08934 6.5 7.66667C6.5 8.15279 6.55336 8.59783 6.6668 9M6 16.3333C6 18.9107 8.68629 21 12 21C15.3137 21 18 19.6667 18 16.3333C18 13.9404 16.9693 12.5782 14.9079 12"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-width="1.5"
+                        />
+                      </svg>
                     </button>
                   </div>
+                  <span class="gt__divider" aria-hidden="true"></span>
                   <button
                     type="button"
-                    class="tool tool--end"
+                    class="gt__trigger"
+                    data-menu="fonts"
+                    aria-label="Fonts"
+                    title="Fonts"
+                    aria-haspopup="menu"
+                    aria-expanded="false"
+                  >
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                      <path
+                        d="M14 19L11.1069 10.7479C9.76348 6.91597 9.09177 5 8 5C6.90823 5 6.23652 6.91597 4.89309 10.7479L2 19M4.5 12H11.5"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="1.5"
+                      />
+                      <path
+                        d="M21.9692 13.9392V18.4392M21.9692 13.9392C22.0164 13.1161 22.0182 12.4891 21.9194 11.9773C21.6864 10.7709 20.4258 10.0439 19.206 9.89599C18.0385 9.75447 17.1015 10.055 16.1535 11.4363M21.9692 13.9392L19.1256 13.9392C18.6887 13.9392 18.2481 13.9603 17.8272 14.0773C15.2545 14.7925 15.4431 18.4003 18.0233 18.845C18.3099 18.8944 18.6025 18.9156 18.8927 18.9026C19.5703 18.8724 20.1955 18.545 20.7321 18.1301C21.3605 17.644 21.9692 16.9655 21.9692 15.9392V13.9392Z"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="1.5"
+                      />
+                    </svg>
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" aria-hidden="true">
+                      <path
+                        d="M18 9C18 9 13.58 15 12 15C10.42 15 6 9 6 9"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="1.5"
+                      />
+                    </svg>
+                  </button>
+                  <button
+                    type="button"
+                    class="gt__trigger"
+                    data-menu="lists"
+                    aria-label="Lists"
+                    title="Lists"
+                    aria-haspopup="menu"
+                    aria-expanded="false"
+                  >
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                      <path
+                        d="M8 5.5L20 5.5M8 12.5L20 12.5M8 19.5L20 19.5"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-width="1.5"
+                      />
+                      <path
+                        d="M4.25 5.5h.01M4.25 12.5h.01M4.25 19.5h.01"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-width="2"
+                      />
+                    </svg>
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" aria-hidden="true">
+                      <path
+                        d="M18 9C18 9 13.58 15 12 15C10.42 15 6 9 6 9"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="1.5"
+                      />
+                    </svg>
+                  </button>
+                  <button
+                    type="button"
+                    class="gt__btn"
+                    data-menu="symbols"
+                    aria-label="Symbols"
+                    title="Symbols"
+                    aria-haspopup="menu"
+                    aria-expanded="false"
+                  >
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                      <path
+                        d="M12.7972 2.90494C13.2554 3.57043 13.9479 4.70769 14.6514 6.04507C15.1942 7.07701 15.4657 7.59298 15.8551 7.86959C16.2444 8.14621 16.812 8.2313 17.9472 8.40149C19.5204 8.63736 20.6806 8.89214 21.3467 9.05516C21.735 9.15017 21.9976 9.50036 21.9976 9.9001C21.9976 10.1262 21.9127 10.344 21.7606 10.5113C21.0637 11.2777 20.3487 12.0836 19.4701 12.961C18.605 13.8249 18.1724 14.2569 18.0253 14.7261C17.8781 15.1954 17.9834 15.7792 18.1939 16.9469C18.3735 17.9433 18.5569 19.1306 18.6921 20.4219C18.7528 21.0024 18.2921 21.5 17.7085 21.5C17.6522 21.5 17.5967 21.4962 17.542 21.4824C17.0502 21.3578 15.919 20.7845 14.1246 19.7243C13.0722 19.1025 12.5461 18.7917 11.9993 18.7917C11.4526 18.7917 10.9265 19.1026 9.87427 19.7244C8.08025 20.7845 6.94977 21.3578 6.45797 21.4824C6.40334 21.4962 6.34784 21.5 6.29148 21.5C5.70788 21.5 5.24716 21.0024 5.30793 20.4219C5.44314 19.1306 5.6265 17.9433 5.80612 16.9469C6.01661 15.7792 6.12186 15.1954 5.97471 14.7261C5.82756 14.2569 5.395 13.8249 4.52987 12.961C3.65132 12.0836 2.93633 11.2777 2.23944 10.5113C2.08729 10.344 2.00244 10.1262 2.00244 9.9001C2.00244 9.50036 2.265 9.15017 2.65328 9.05516C3.31945 8.89214 4.4796 8.63736 6.05284 8.40149C7.18801 8.2313 7.75559 8.14621 8.14498 7.86958C8.53437 7.59295 8.80577 7.07698 9.34859 6.04505C10.0521 4.70768 10.7445 3.57044 11.2026 2.90495C11.3825 2.64364 11.6827 2.5 11.9999 2.5C12.3171 2.5 12.6173 2.64364 12.7972 2.90494Z"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="1.5"
+                      />
+                    </svg>
+                  </button>
+                  <button
+                    type="button"
+                    class="gt__btn"
                     data-clear
                     aria-label="Clear formatting"
                     title="Clear formatting"
@@ -237,10 +404,59 @@
                       />
                     </svg>
                   </button>
+                  <div class="gt__history">
+                    <button
+                      type="button"
+                      class="gt__btn"
+                      data-undo
+                      aria-label="Undo (Ctrl+Z)"
+                      title="Undo (Ctrl+Z)"
+                    >
+                      <svg
+                        viewBox="0 0 24 24"
+                        width="18"
+                        height="18"
+                        fill="none"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M3 12C3 16.9706 7.02944 21 12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C8.79275 3 5.97733 4.67765 4.38341 7.20327M3.29339 3.00076L3.46556 5.05452C3.58958 6.53384 3.65159 7.27349 4.13359 7.68914C4.61559 8.10479 5.32673 8.03185 6.74899 7.88595L8.79339 7.67625"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="1.5"
+                        />
+                      </svg>
+                    </button>
+                    <button
+                      type="button"
+                      class="gt__btn"
+                      data-redo
+                      aria-label="Redo (Ctrl+Shift+Z)"
+                      title="Redo (Ctrl+Shift+Z)"
+                    >
+                      <svg
+                        viewBox="0 0 24 24"
+                        width="18"
+                        height="18"
+                        fill="none"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C15.2073 3 18.0227 4.67765 19.6166 7.20327M20.7066 3.00076L20.5344 5.05452C20.4104 6.53384 20.3484 7.27349 19.8664 7.68914C19.3844 8.10479 18.6733 8.03185 17.251 7.88595L15.2066 7.67625"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="1.5"
+                        />
+                      </svg>
+                    </button>
+                  </div>
+                  <div class="gt__panel" id="gt-panel" role="menu" hidden></div>
                 </div>
 
                 <label class="sr-only" for="demo-text">Try Glyphly: post text</label>
-                <textarea id="demo-text" class="composer__text" rows="8" spellcheck="false">
+                <textarea id="demo-text" class="li-compose__text" rows="8" spellcheck="false">
 3 lessons from my first startup:
 
 Ship early.
@@ -249,31 +465,196 @@ Hire slowly.
 
 Which one did you learn the hard way?</textarea>
 
-                <div class="composer__foot">
+                <div class="li-compose__foot">
                   <span class="count" id="demo-count" aria-live="polite">0 / 3,000</span>
-                  <button type="button" class="btn btn--secondary btn--small" id="demo-copy">
+                  <button type="button" class="li-pill li-pill--solid" id="demo-copy">
                     Copy text
                   </button>
                 </div>
               </div>
 
-              <div class="feed" aria-label="How the post looks in the feed">
+              <div class="feed">
                 <p class="feed__label">In the feed</p>
-                <div class="feed__card">
-                  <div class="composer__head">
-                    <span class="avatar" aria-hidden="true">AM</span>
-                    <span class="who">
-                      <span class="who__name">Alex Morgan</span>
-                      <span class="who__meta">Product designer, now</span>
+                <article class="li-post" aria-label="How the post looks in the feed">
+                  <header class="li-post__author">
+                    <span class="li-avatar li-avatar--photo" aria-hidden="true"></span>
+                    <span class="li-post__names">
+                      <span class="li-post__name-row"
+                        ><strong>Alex Morgan</strong><span class="li-muted"> • You</span></span
+                      >
+                      <span class="li-muted li-post__headline"
+                        >Product designer · Sharing what I learn building apps</span
+                      >
+                      <span class="li-muted li-post__time"
+                        >now •
+                        <svg
+                          viewBox="0 0 24 24"
+                          width="12"
+                          height="12"
+                          fill="none"
+                          aria-hidden="true"
+                        >
+                          <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" />
+                          <path
+                            d="M8 12C8 18 12 22 12 22C12 22 16 18 16 12C16 6 12 2 12 2C12 2 8 6 8 12Z"
+                            stroke="currentColor"
+                            stroke-linejoin="round"
+                            stroke-width="1.5"
+                          />
+                          <path
+                            d="M21 15H3M21 9H3"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-width="1.5"
+                          />
+                        </svg>
+                      </span>
                     </span>
-                  </div>
-                  <p class="feed__text" id="feed-text"></p>
-                  <div class="feed__actions" aria-hidden="true">
-                    <span>Like</span><span>Comment</span><span>Repost</span>
-                  </div>
-                </div>
+                    <span class="li-post__menu" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
+                        <path
+                          d="M6 12.5V12M18 12.5V12M12 12.5V12"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-width="2.5"
+                        />
+                      </svg>
+                      <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
+                        <path
+                          d="M18 6L6 18M6 6l12 12"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-width="1.5"
+                        />
+                      </svg>
+                    </span>
+                  </header>
+                  <p class="li-post__text" id="feed-text"></p>
+                  <footer class="li-post__bar" aria-hidden="true">
+                    <span class="li-post__actions">
+                      <span class="li-post__action"
+                        ><svg
+                          width="20"
+                          height="20"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.7"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="M7.5 10.5v9h-3a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3Zm0 0 3.6-6.3a1.7 1.7 0 0 1 3.1 1.3L13.4 9.5h5.3a1.8 1.8 0 0 1 1.8 2.1l-1.1 6.4a1.8 1.8 0 0 1-1.8 1.5H7.5"
+                          /></svg
+                        >39</span
+                      >
+                      <span class="li-post__action"
+                        ><svg
+                          width="20"
+                          height="20"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.7"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="M12 4c4.7 0 8.5 3.1 8.5 7s-3.8 7-8.5 7c-1 0-2-.1-2.9-.4L4.5 20l1.2-3.6C4.3 15 3.5 13.1 3.5 11c0-3.9 3.8-7 8.5-7Z"
+                          /></svg
+                        >4</span
+                      >
+                      <span class="li-post__action"
+                        ><svg
+                          width="20"
+                          height="20"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.7"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="M16.5 3.5 19.5 6.5l-3 3M19.5 6.5H8a3.5 3.5 0 0 0-3.5 3.5v1.5M7.5 20.5l-3-3 3-3M4.5 17.5H16a3.5 3.5 0 0 0 3.5-3.5v-1.5"
+                          /></svg
+                        >2</span
+                      >
+                      <span class="li-post__action"
+                        ><svg
+                          width="20"
+                          height="20"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.7"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="M20.5 3.5 3.5 10.6l6.8 2.6 2.6 6.8 7.6-16.5ZM10.3 13.2l4.4-4.4"
+                          /></svg
+                      ></span>
+                    </span>
+                    <span class="li-post__reactions">
+                      <svg width="18" height="18" viewBox="0 0 16 16">
+                        <defs>
+                          <linearGradient id="rx-like" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0" stop-color="#5aa7f5" />
+                            <stop offset="1" stop-color="#1a6fd1" />
+                          </linearGradient>
+                        </defs>
+                        <circle cx="8" cy="8" r="8" fill="url(#rx-like)" />
+                        <path
+                          fill="#fff"
+                          d="M4.4 7.3h1.5v4.6H4.4a.5.5 0 0 1-.5-.5V7.8a.5.5 0 0 1 .5-.5Zm2.2 4.6V7.4l1.8-3c.3-.5 1.2-.3 1.2.3v2.1h2.1c.6 0 1 .5.9 1.1l-.6 3.1c-.1.5-.5.9-1 .9H6.6Z"
+                        />
+                      </svg>
+                      <svg width="18" height="18" viewBox="0 0 16 16">
+                        <defs>
+                          <linearGradient id="rx-love" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0" stop-color="#f0826b" />
+                            <stop offset="1" stop-color="#c9472b" />
+                          </linearGradient>
+                        </defs>
+                        <circle cx="8" cy="8" r="8" fill="url(#rx-love)" />
+                        <path
+                          fill="#fff"
+                          d="M8 12.2 4.6 9.1A2.2 2.2 0 0 1 7.7 6L8 6.3l.3-.3a2.2 2.2 0 0 1 3.1 3.1L8 12.2Z"
+                        />
+                      </svg>
+                      <svg width="18" height="18" viewBox="0 0 16 16">
+                        <defs>
+                          <linearGradient id="rx-cel" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0" stop-color="#7fc35b" />
+                            <stop offset="1" stop-color="#3f8a2b" />
+                          </linearGradient>
+                        </defs>
+                        <circle cx="8" cy="8" r="8" fill="url(#rx-cel)" />
+                        <g fill="#fff">
+                          <rect
+                            x="4.6"
+                            y="5.6"
+                            width="3.2"
+                            height="6.4"
+                            rx="1.6"
+                            transform="rotate(-18 6.2 8.8)"
+                          />
+                          <rect
+                            x="8.2"
+                            y="5.6"
+                            width="3.2"
+                            height="6.4"
+                            rx="1.6"
+                            transform="rotate(18 9.8 8.8)"
+                          />
+                        </g>
+                      </svg>
+                    </span>
+                  </footer>
+                </article>
                 <p class="feed__note">
-                  LinkedIn shows the first three lines, then cuts the rest behind “…more”. Put the
+                  The feed shows about three lines, then cuts the rest with a “more” link. Put the
                   line that matters up top.
                 </p>
               </div>
@@ -694,12 +1075,46 @@ Which one did you learn the hard way?</textarea>
         <div class="wrap">
           <div class="cta">
             <h2 id="install-title">Style your next post where you write it</h2>
-            <p>Free to install. The toolbar appears the next time you open a post box.</p>
+            <p>
+              Free, for Chrome, Edge and Brave on desktop. The zip below is always the newest build.
+            </p>
             <div class="actions">
-              <!-- STORE_URL: Chrome Web Store and Edge Add-ons links go here once the listings are live. -->
-              <a class="btn btn--primary btn--hero" href="#install">Add to Chrome</a>
-              <a class="btn btn--secondary btn--hero" href="#install">Get it for Edge</a>
+              <a
+                class="btn btn--primary btn--hero"
+                href="https://github.com/mezan-shadhinlab/glyphly-site/tree/main/downloads"
+                data-download
+                >Download the extension</a
+              >
             </div>
+            <p class="cta__meta" id="download-meta" hidden></p>
+            <ol class="install">
+              <li>
+                <span class="install__n">1</span>
+                <span
+                  >Unzip the file you downloaded. Keep the folder somewhere it won’t be
+                  deleted.</span
+                >
+              </li>
+              <li>
+                <span class="install__n">2</span>
+                <span>
+                  Open <code>chrome://extensions</code>, or <code>edge://extensions</code> in Edge,
+                  and turn on Developer mode.
+                </span>
+              </li>
+              <li>
+                <span class="install__n">3</span>
+                <span>Click Load unpacked and choose the unzipped folder.</span>
+              </li>
+              <li>
+                <span class="install__n">4</span>
+                <span>Open LinkedIn and start a post. The toolbar sits above your text.</span>
+              </li>
+            </ol>
+            <p class="cta__note">
+              To update, download the new zip, replace the folder, then click the reload icon on
+              Glyphly’s card in the extensions page.
+            </p>
           </div>
         </div>
       </section>
@@ -753,7 +1168,10 @@ Which one did you learn the hard way?</textarea>
         const STYLES = {
           bold: range(0x1d5d4, 0x1d5ee, 0x1d7ec),
           italic: range(0x1d608, 0x1d622),
+          boldItalic: range(0x1d63c, 0x1d656),
           serifBold: range(0x1d400, 0x1d41a, 0x1d7ce),
+          serifItalic: range(0x1d434, 0x1d44e, 0, { h: 0x210e }),
+          serifBoldItalic: range(0x1d468, 0x1d482),
           boldScript: range(0x1d4d0, 0x1d4ea),
           fraktur: range(0x1d504, 0x1d51e, 0, {
             C: 0x212d,
@@ -818,66 +1236,306 @@ Which one did you learn the hard way?</textarea>
         const count = document.getElementById('demo-count');
         const copy = document.getElementById('demo-copy');
         const feed = document.getElementById('feed-text');
-        const updateCount = () => {
-          count.textContent = `${area.value.length.toLocaleString('en-US')} / 3,000`;
-          // The feed shows the first three lines, then cuts with "…more".
-          const lines = area.value.split('\n');
-          const shown = lines.slice(0, 3).join('\n');
+        const panel = document.getElementById('gt-panel');
+        const toolbar = panel.parentElement;
+
+        // The feed shows up to 3 lines or 210 characters, then "…more" (src/core/preview/fold.ts).
+        const fold = (text) => {
+          const trimmed = text.trim();
+          const lines = trimmed.split('\n');
+          const first = lines.slice(0, 3).join('\n');
+          const chars = Array.from(first);
+          if (chars.length > 210) {
+            const cut = chars.slice(0, 210).join('');
+            const space = cut.lastIndexOf(' ');
+            return [(space > 150 ? cut.slice(0, space) : cut).trimEnd(), true];
+          }
+          return [first.trimEnd(), lines.length > 3];
+        };
+        const render = () => {
+          count.textContent = `${Array.from(area.value).length.toLocaleString('en-US')} / 3,000`;
+          const [shown, cut] = fold(area.value);
           feed.textContent = shown;
-          if (lines.length > 3) {
+          if (cut) {
             const more = document.createElement('span');
-            more.className = 'feed__more';
-            more.textContent = '…more';
-            feed.append(' ', more);
+            more.className = 'li-post__more';
+            more.textContent = 'more';
+            feed.append('… ', more);
           }
         };
+
+        // Undo and redo keep the text and the selection, like the toolbar's own history.
+        const past = [];
+        const future = [];
+        const snapshot = () => ({ v: area.value, s: area.selectionStart, e: area.selectionEnd });
+        const restore = (snap) => {
+          area.value = snap.v;
+          area.focus();
+          area.setSelectionRange(snap.s, snap.e);
+          render();
+        };
+        const remember = () => {
+          past.push(snapshot());
+          if (past.length > 100) past.shift();
+          future.length = 0;
+        };
+        const undo = () => past.length && (future.push(snapshot()), restore(past.pop()));
+        const redo = () => future.length && (past.push(snapshot()), restore(future.pop()));
+        let typing = null;
+        area.addEventListener('beforeinput', () => {
+          if (!typing) remember();
+          clearTimeout(typing);
+          typing = setTimeout(() => (typing = null), 600);
+        });
 
         const selectedRange = () => {
           let { selectionStart: s, selectionEnd: e } = area;
           if (s === e) {
-            // Nothing selected: style the line the cursor is on.
+            // Nothing selected: use the line the cursor is on.
             s = area.value.lastIndexOf('\n', s - 1) + 1;
             const nl = area.value.indexOf('\n', e);
             e = nl === -1 ? area.value.length : nl;
           }
           return [s, e];
         };
-        const replace = (fn) => {
-          const [s, e] = selectedRange();
+        const replace = (fn, range = selectedRange()) => {
+          const [s, e] = range;
           const next = fn(area.value.slice(s, e));
+          remember();
           area.focus();
           area.setRangeText(next, s, e, 'select');
-          updateCount();
+          render();
+        };
+        const insert = (text) => {
+          remember();
+          area.focus();
+          area.setRangeText(text, area.selectionStart, area.selectionEnd, 'end');
+          render();
         };
 
-        document
-          .querySelectorAll('[data-style]')
-          .forEach((btn) =>
-            btn.addEventListener('click', () => replace((t) => restyle(t, btn.dataset.style))),
+        // Lists: every selected line gets a marker; picking the same list again removes it.
+        const LISTS = [
+          ['bullet', 'Bullets', () => '•'],
+          ['numbered', 'Numbers', (i) => `${i + 1}.`],
+          ['check', 'Checks', () => '✓'],
+          ['rightArrow', 'Arrows', () => '→'],
+          ['star', 'Stars', () => '★'],
+          ['pointer', 'Pointers', () => '➤'],
+          ['lettered', 'Letters', (i) => `${String.fromCharCode(97 + (i % 26))}.`],
+          ['emojiNumbered', 'Emoji numbers', (i) => (i === 9 ? '🔟' : `${i + 1}️⃣`)],
+        ];
+        const PREFIX = /^(?:[•✓→★➤]|\d{1,3}\.|[a-z]\.|\d️⃣|🔟)\s/u;
+        const toggleList = (text, marker) => {
+          const lines = text.split('\n');
+          let n = 0;
+          const isList = lines
+            .filter((l) => l.trim())
+            .every((l) => l.startsWith(`${marker(n++)} `));
+          n = 0;
+          return lines
+            .map((l) => {
+              const bare = l.replace(PREFIX, '');
+              if (isList || !l.trim()) return bare;
+              return `${marker(n++)} ${bare}`;
+            })
+            .join('\n');
+        };
+        const lineRange = () => {
+          const s = area.value.lastIndexOf('\n', area.selectionStart - 1) + 1;
+          const nl = area.value.indexOf(
+            '\n',
+            area.selectionEnd - (area.selectionEnd > area.selectionStart ? 1 : 0),
           );
-        document
+          return [s, nl === -1 ? area.value.length : nl];
+        };
+
+        const VARIANTS = {
+          bold: [
+            ['bold', 'Sans bold'],
+            ['serifBold', 'Serif bold'],
+          ],
+          italic: [
+            ['italic', 'Sans italic'],
+            ['serifItalic', 'Serif italic'],
+          ],
+          boldItalic: [
+            ['boldItalic', 'Sans bold italic'],
+            ['serifBoldItalic', 'Serif bold italic'],
+          ],
+        };
+        // Each split button applies the variant picked last.
+        const current = { bold: 'bold', italic: 'italic', boldItalic: 'boldItalic' };
+        const FONTS = [
+          ['bold', 'Bold'],
+          ['italic', 'Italic'],
+          ['boldItalic', 'Bold italic'],
+          ['serifBold', 'Serif bold'],
+          ['serifItalic', 'Serif italic'],
+          ['serifBoldItalic', 'Serif bold italic'],
+          ['boldScript', 'Script'],
+          ['fraktur', 'Gothic'],
+          ['double', 'Double-struck'],
+          ['mono', 'Monospace'],
+          ['smallCaps', 'Small caps'],
+          ['bubble', 'Bubble'],
+        ];
+        const SYMBOLS = Array.from('→✓★•✦➤↳✗◆▸»☆✅🚀💡📌🔥👉✨🎯📈💬🙌👇');
+
+        let openTrigger = null;
+        const closeMenu = () => {
+          if (!openTrigger) return;
+          openTrigger.setAttribute('aria-expanded', 'false');
+          openTrigger = null;
+          panel.hidden = true;
+          panel.replaceChildren();
+        };
+        const item = (cls, onPick, ...parts) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = cls;
+          b.setAttribute('role', 'menuitem');
+          for (const [c, t] of parts) {
+            const span = document.createElement('span');
+            span.className = c;
+            span.textContent = t;
+            b.append(span);
+          }
+          // Keep the text selection while picking.
+          b.addEventListener('mousedown', (ev) => ev.preventDefault());
+          b.addEventListener('click', () => {
+            closeMenu();
+            onPick();
+          });
+          return b;
+        };
+        const sample = () => {
+          const [s, e] = selectedRange();
+          const t = Array.from(restyle(area.value.slice(s, e), null).trim());
+          return t.length ? t.slice(0, 18).join('') : 'Glyphly';
+        };
+        const buildMenu = (name) => {
+          panel.className = 'gt__panel';
+          if (name.startsWith('variant-')) {
+            const key = name.slice(8);
+            for (const [id, label] of VARIANTS[key])
+              panel.append(
+                item(
+                  'gt__item',
+                  () => {
+                    current[key] = id;
+                    replace((t) => restyle(t, id));
+                  },
+                  ['gt__item-label', restyle(label, id)],
+                ),
+              );
+          } else if (name === 'fonts') {
+            panel.classList.add('gt__panel--fonts');
+            const text = sample();
+            for (const [id, label] of FONTS)
+              panel.append(
+                item(
+                  'gt__font',
+                  () => replace((t) => restyle(t, id)),
+                  ['gt__font-preview', restyle(text, id)],
+                  ['gt__font-name', label],
+                ),
+              );
+          } else if (name === 'lists') {
+            for (const [, label, marker] of LISTS)
+              panel.append(
+                item(
+                  'gt__item',
+                  () => replace((t) => toggleList(t, marker), lineRange()),
+                  ['gt__item-marker', [0, 1, 2].map((i) => marker(i)).join(' ')],
+                  ['gt__item-label', label],
+                ),
+              );
+          } else if (name === 'symbols') {
+            panel.classList.add('gt__panel--symbols');
+            for (const sym of SYMBOLS) {
+              const b = item('gt__sym', () => insert(sym), ['', sym]);
+              b.setAttribute('aria-label', `Insert ${sym}`);
+              panel.append(b);
+            }
+          }
+        };
+        const openMenu = (trigger) => {
+          if (openTrigger === trigger) return closeMenu();
+          closeMenu();
+          openTrigger = trigger;
+          trigger.setAttribute('aria-expanded', 'true');
+          buildMenu(trigger.dataset.menu);
+          // Open under the trigger, kept inside the toolbar's width.
+          const tb = toolbar.getBoundingClientRect();
+          const r = trigger.getBoundingClientRect();
+          panel.hidden = false;
+          const left = Math.min(r.left - tb.left, tb.width - panel.offsetWidth);
+          panel.style.left = `${Math.max(0, left)}px`;
+          panel.style.top = `${r.bottom - tb.top + 4}px`;
+          panel.querySelector('button')?.focus({ preventScroll: true });
+        };
+
+        toolbar.addEventListener('mousedown', (ev) => {
+          // Buttons don't steal the selection from the post box.
+          if (ev.target.closest('button')) ev.preventDefault();
+        });
+        toolbar
+          .querySelectorAll('[data-menu]')
+          .forEach((t) => t.addEventListener('click', () => openMenu(t)));
+        toolbar
+          .querySelectorAll('[data-split]')
+          .forEach((b) =>
+            b.addEventListener('click', () => replace((t) => restyle(t, current[b.dataset.split]))),
+          );
+        toolbar
           .querySelectorAll('[data-mark]')
-          .forEach((btn) =>
-            btn.addEventListener('click', () =>
-              replace((t) => toggleMark(t, MARKS[btn.dataset.mark])),
-            ),
+          .forEach((b) =>
+            b.addEventListener('click', () => replace((t) => toggleMark(t, MARKS[b.dataset.mark]))),
           );
-        document
+        toolbar
           .querySelector('[data-clear]')
-          .addEventListener('click', () => replace((t) => restyle(t, null).replace(/[̶̲]/g, '')));
+          .addEventListener('click', () => replace((t) => restyle(t, null).replace(/[̶̲]/g, '')));
+        toolbar.querySelector('[data-undo]').addEventListener('click', undo);
+        toolbar.querySelector('[data-redo]').addEventListener('click', redo);
+        document.addEventListener('click', (ev) => {
+          if (openTrigger && !ev.target.closest('.gt')) closeMenu();
+        });
+        panel.addEventListener('keydown', (ev) => {
+          const items = [...panel.querySelectorAll('button')];
+          const i = items.indexOf(document.activeElement);
+          if (ev.key === 'Escape') {
+            const t = openTrigger;
+            closeMenu();
+            t.focus();
+          } else if (ev.key === 'ArrowDown' || ev.key === 'ArrowRight') {
+            ev.preventDefault();
+            items[(i + 1) % items.length].focus();
+          } else if (ev.key === 'ArrowUp' || ev.key === 'ArrowLeft') {
+            ev.preventDefault();
+            items[(i - 1 + items.length) % items.length].focus();
+          }
+        });
 
         area.addEventListener('keydown', (ev) => {
-          if (!(ev.ctrlKey || ev.metaKey) || ev.altKey || ev.shiftKey) return;
+          if (!(ev.ctrlKey || ev.metaKey) || ev.altKey) return;
           const key = ev.key.toLowerCase();
-          if (key === 'b' || key === 'i') {
+          if (key === 'z') {
             ev.preventDefault();
-            replace((t) => restyle(t, key === 'b' ? 'bold' : 'italic'));
+            ev.shiftKey ? redo() : undo();
+          } else if (key === 'y' && !ev.shiftKey) {
+            ev.preventDefault();
+            redo();
+          } else if (ev.shiftKey) {
+            return;
+          } else if (key === 'b' || key === 'i') {
+            ev.preventDefault();
+            replace((t) => restyle(t, current[key === 'b' ? 'bold' : 'italic']));
           } else if (key === 'u') {
             ev.preventDefault();
             replace((t) => toggleMark(t, MARKS.u));
           }
         });
-        area.addEventListener('input', updateCount);
+        area.addEventListener('input', render);
 
         copy.addEventListener('click', async () => {
           try {
@@ -885,30 +1543,57 @@ Which one did you learn the hard way?</textarea>
             copy.textContent = 'Copied';
           } catch {
             area.select();
-            copy.textContent = 'Press Ctrl+C to copy';
+            copy.textContent = 'Press Ctrl+C';
           }
           setTimeout(() => (copy.textContent = 'Copy text'), 1800);
         });
 
         // One moment on load: the first line turns bold, the way it would in the post box.
         const firstLine = area.value.indexOf(':');
-        const boldBtn = document.querySelector('.tool[data-style="bold"]');
+        const boldBtn = toolbar.querySelector('[data-split="bold"]');
         const showBold = () => {
+          remember();
           area.value =
             restyle(area.value.slice(0, firstLine), 'bold') + area.value.slice(firstLine);
-          updateCount();
+          render();
         };
-        updateCount();
+        render();
         if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
           showBold();
         } else {
           setTimeout(() => {
-            if (document.activeElement === area) return;
+            if (document.activeElement === area || past.length) return;
             boldBtn.classList.add('is-pressed');
             showBold();
             area.classList.add('is-flash');
             setTimeout(() => boldBtn.classList.remove('is-pressed'), 700);
           }, 900);
+        }
+      })();
+
+      // The download button always points at the newest build, listed in downloads/latest.json.
+      (async () => {
+        try {
+          const res = await fetch('downloads/latest.json', { cache: 'no-cache' });
+          if (!res.ok) return;
+          const latest = await res.json();
+          const href = `downloads/${latest.file}`;
+          for (const a of document.querySelectorAll('[data-download]')) {
+            a.href = href;
+            a.setAttribute('download', latest.file);
+          }
+          const built = new Date(`${latest.built}T00:00:00Z`).toLocaleDateString('en-GB', {
+            day: 'numeric',
+            month: 'short',
+            year: 'numeric',
+            timeZone: 'UTC',
+          });
+          const mb = (latest.size / 1e6).toFixed(1);
+          const meta = document.getElementById('download-meta');
+          meta.textContent = `Version ${latest.version}, built ${built}, ${mb} MB zip`;
+          meta.hidden = false;
+        } catch {
+          // Offline or opened from a file: the button falls back to the downloads folder on GitHub.
         }
       })();
     </script>
