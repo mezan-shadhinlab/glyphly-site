@@ -1202,6 +1202,17 @@ a {
   color: var(--text);
 }
 
+.guide__text .guide__dl {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.guide__text .guide__dl:hover {
+  text-decoration-thickness: 2px;
+}
+
 .guide__text .guide__tip {
   font-size: 14px;
   color: var(--muted);
