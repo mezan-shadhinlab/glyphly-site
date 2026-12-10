@@ -40,7 +40,7 @@
         <nav class="nav__links" aria-label="Sections">
           <a href="#features">Features</a>
           <a href="#styles">Styles</a>
-          <a href="#how">How it works</a>
+          <a href="#install">Install</a>
           <a href="#faq">FAQ</a>
         </nav>
         <a class="btn btn--primary btn--nav" href="#download">Download</a>
@@ -1386,34 +1386,274 @@ Which one did you learn the hard way?</textarea>
                 ><span>Download the extension</span></a
               >
               <p class="cta__meta" id="download-meta" hidden></p>
+              <p class="cta__guide">
+                New to Developer mode? <a href="#install">Follow the step-by-step install guide</a>
+              </p>
             </div>
-            <ol class="install" aria-label="How to install">
-              <li>
-                <span class="install__n">1</span
-                ><span
-                  >Unzip the file you downloaded. Keep the folder somewhere it won’t be
-                  deleted.</span
+          </div>
+        </div>
+      </section>
+      <section class="section section--tint" id="install" aria-labelledby="install-title">
+        <div class="wrap">
+          <header class="section__head" data-reveal>
+            <h2 id="install-title">How to install</h2>
+            <p>
+              Glyphly isn’t in the Chrome Web Store yet, so you add it in Developer mode. It takes
+              about a minute, and the same steps work in Edge and Brave.
+            </p>
+          </header>
+          <ol class="guide">
+            <li class="guide__step" data-reveal>
+              <span class="guide__n">1</span>
+              <div class="guide__text">
+                <h3>Download the zip</h3>
+                <p>
+                  Click <strong>Download the extension</strong> on this page. A file named like
+                  <code>glyphly-v0.1.0-eb4a5fc.zip</code> lands in your Downloads folder.
+                </p>
+              </div>
+              <div class="mock mock--file">
+                <span class="mock__fileicon"
+                  ><svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+                    <path
+                      d="M20 13V10.6569C20 9.83935 20 9.4306 19.8478 9.06306C19.6955 8.69552 19.4065 8.40649 18.8284 7.82843L14.0919 3.09188C13.593 2.593 13.3436 2.34355 13.0345 2.19575C12.9702 2.165 12.9044 2.13772 12.8372 2.11401C12.5141 2 12.1614 2 11.4558 2C8.21082 2 6.58831 2 5.48933 2.88607C5.26731 3.06508 5.06508 3.26731 4.88607 3.48933C4 4.58831 4 6.21082 4 9.45584V13M13 2.5V3C13 5.82843 13 7.24264 13.8787 8.12132C14.7574 9 16.1716 9 19 9H19.5"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.5"
+                    />
+                    <path
+                      d="M11 16H12M12 16H13M12 16V22M12 22H11M12 22H13M15.5 22V16H17.3618C18.0675 16 18.7977 16.3516 18.9492 17.0408C19.0128 17.33 19.0109 17.6038 18.9488 17.8923C18.7936 18.6138 18.0392 19 17.3012 19H16M5.00003 16H8.2C8.36569 16 8.5 16.1343 8.5 16.3V16.4054C8.5 16.467 8.48107 16.527 8.44577 16.5775L5.06872 21.4018C5.02399 21.4657 5 21.5418 5 21.6198C5 21.8298 5.17021 22 5.38016 22H8.32349"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.5"
+                    /></svg
+                ></span>
+                <span class="mock__filetext"
+                  ><strong>glyphly-v0.1.0-eb4a5fc.zip</strong><span>2.0 MB, done</span></span
                 >
-              </li>
-              <li>
-                <span class="install__n">2</span
-                ><span
-                  >Open <code>chrome://extensions</code>, or <code>edge://extensions</code> in Edge,
-                  and turn on Developer mode.</span
-                >
-              </li>
-              <li>
-                <span class="install__n">3</span
-                ><span>Click Load unpacked and choose the unzipped folder.</span>
-              </li>
-              <li>
-                <span class="install__n">4</span
-                ><span
-                  >Open LinkedIn, X, Facebook or YouTube and start a post. The toolbar sits above
-                  your text.</span
-                >
-              </li>
-            </ol>
+              </div>
+            </li>
+            <li class="guide__step" data-reveal>
+              <span class="guide__n">2</span>
+              <div class="guide__text">
+                <h3>Unzip it into its own folder</h3>
+                <p>
+                  On Windows, right-click the zip and choose <strong>Extract All</strong>. On a Mac,
+                  double-click it. You get a folder with <code>manifest.json</code> inside.
+                </p>
+                <p class="guide__tip">
+                  Move the folder somewhere it will stay, like Documents. Chrome loads Glyphly from
+                  this folder every time, so don’t delete it.
+                </p>
+              </div>
+              <div class="mock mock--folder">
+                <div class="mock__row mock__row--head">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                    <path
+                      d="M13.6656 6.49446H16C18.8284 6.49446 20.2426 6.49446 21.1213 7.37314C22 8.25182 22 9.66603 22 12.4945V14.5C22 17.3284 22 18.7426 21.1213 19.6213C20.2426 20.5 18.8284 20.5 16 20.5H8C5.17157 20.5 3.75736 20.5 2.87868 19.6213C2 18.7426 2 17.3284 2 14.5V8.99183C2 6.65409 2 5.48521 2.61604 4.67881C2.7778 4.46706 2.96706 4.2778 3.17881 4.11604C3.98521 3.5 5.15409 3.5 7.49183 3.5C8.16633 3.5 8.50358 3.5 8.81392 3.60442C8.8976 3.63257 8.97932 3.66623 9.05854 3.70518C9.35239 3.84965 9.59179 4.08719 10.0706 4.56227L10.8483 5.33389C11.4254 5.9066 11.714 6.19295 12.08 6.3437C12.446 6.49446 12.8525 6.49446 13.6656 6.49446Z"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.5"
+                    /></svg
+                  ><span>glyphly-v0.1.0-eb4a5fc</span>
+                </div>
+                <div class="mock__row">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true">
+                    <path
+                      d="M13.6656 6.49446H16C18.8284 6.49446 20.2426 6.49446 21.1213 7.37314C22 8.25182 22 9.66603 22 12.4945V14.5C22 17.3284 22 18.7426 21.1213 19.6213C20.2426 20.5 18.8284 20.5 16 20.5H8C5.17157 20.5 3.75736 20.5 2.87868 19.6213C2 18.7426 2 17.3284 2 14.5V8.99183C2 6.65409 2 5.48521 2.61604 4.67881C2.7778 4.46706 2.96706 4.2778 3.17881 4.11604C3.98521 3.5 5.15409 3.5 7.49183 3.5C8.16633 3.5 8.50358 3.5 8.81392 3.60442C8.8976 3.63257 8.97932 3.66623 9.05854 3.70518C9.35239 3.84965 9.59179 4.08719 10.0706 4.56227L10.8483 5.33389C11.4254 5.9066 11.714 6.19295 12.08 6.3437C12.446 6.49446 12.8525 6.49446 13.6656 6.49446Z"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.5"
+                    /></svg
+                  ><span>_locales</span>
+                </div>
+                <div class="mock__row">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true">
+                    <path
+                      d="M13.6656 6.49446H16C18.8284 6.49446 20.2426 6.49446 21.1213 7.37314C22 8.25182 22 9.66603 22 12.4945V14.5C22 17.3284 22 18.7426 21.1213 19.6213C20.2426 20.5 18.8284 20.5 16 20.5H8C5.17157 20.5 3.75736 20.5 2.87868 19.6213C2 18.7426 2 17.3284 2 14.5V8.99183C2 6.65409 2 5.48521 2.61604 4.67881C2.7778 4.46706 2.96706 4.2778 3.17881 4.11604C3.98521 3.5 5.15409 3.5 7.49183 3.5C8.16633 3.5 8.50358 3.5 8.81392 3.60442C8.8976 3.63257 8.97932 3.66623 9.05854 3.70518C9.35239 3.84965 9.59179 4.08719 10.0706 4.56227L10.8483 5.33389C11.4254 5.9066 11.714 6.19295 12.08 6.3437C12.446 6.49446 12.8525 6.49446 13.6656 6.49446Z"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.5"
+                    /></svg
+                  ><span>assets</span>
+                </div>
+                <div class="mock__row mock__row--hit">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true">
+                    <path
+                      d="M8 7L16 7"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.5"
+                    />
+                    <path
+                      d="M8 11L12 11"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.5"
+                    />
+                    <path
+                      d="M13 21.5V21C13 18.1716 13 16.7574 13.8787 15.8787C14.7574 15 16.1716 15 19 15H19.5M20 13.3431V10C20 6.22876 20 4.34315 18.8284 3.17157C17.6569 2 15.7712 2 12 2C8.22877 2 6.34315 2 5.17157 3.17157C4 4.34314 4 6.22876 4 10L4 14.5442C4 17.7892 4 19.4117 4.88607 20.5107C5.06508 20.7327 5.26731 20.9349 5.48933 21.1139C6.58831 22 8.21082 22 11.4558 22C12.1614 22 12.5141 22 12.8372 21.886C12.9044 21.8623 12.9702 21.835 13.0345 21.8043C13.3436 21.6564 13.593 21.407 14.0919 20.9081L18.8284 16.1716C19.4065 15.5935 19.6955 15.3045 19.8478 14.9369C20 14.5694 20 14.1606 20 13.3431Z"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.5"
+                    /></svg
+                  ><span>manifest.json</span>
+                </div>
+              </div>
+            </li>
+            <li class="guide__step" data-reveal>
+              <span class="guide__n">3</span>
+              <div class="guide__text">
+                <h3>Open the extensions page</h3>
+                <p>
+                  Open a new tab, type <code>chrome://extensions</code> in the address bar and press
+                  Enter. You can also open the <strong>⋮</strong> menu, then
+                  <strong>Extensions</strong>, then <strong>Manage Extensions</strong>.
+                </p>
+                <p class="guide__tip">
+                  In Edge use <code>edge://extensions</code>, and in Brave use
+                  <code>brave://extensions</code>.
+                </p>
+              </div>
+              <div class="mock mock--bar">
+                <span class="mock__dots"><i></i><i></i><i></i></span>
+                <span class="mock__url"
+                  ><svg viewBox="0 0 24 24" width="14" height="14" fill="none" aria-hidden="true">
+                    <path
+                      d="M17 17L21 21"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.5"
+                    />
+                    <path
+                      d="M19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19C15.4183 19 19 15.4183 19 11Z"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.5"
+                    /></svg
+                  ><span>chrome://extensions</span><span class="mock__caret"></span
+                ></span>
+              </div>
+            </li>
+            <li class="guide__step" data-reveal>
+              <span class="guide__n">4</span>
+              <div class="guide__text">
+                <h3>Turn on Developer mode</h3>
+                <p>
+                  Find the <strong>Developer mode</strong> switch in the top-right corner of the
+                  page and turn it on. A row of new buttons appears.
+                </p>
+                <p class="guide__tip">In Edge, the switch is in the left sidebar.</p>
+              </div>
+              <div class="mock mock--toggle">
+                <span>Developer mode</span>
+                <span class="mock__switch" aria-hidden="true"><i></i></span>
+              </div>
+            </li>
+            <li class="guide__step" data-reveal>
+              <span class="guide__n">5</span>
+              <div class="guide__text">
+                <h3>Click Load unpacked and choose the folder</h3>
+                <p>
+                  Click <strong>Load unpacked</strong>, then select the folder you unzipped in step
+                  2, the one that holds <code>manifest.json</code>. Glyphly’s card appears in the
+                  list.
+                </p>
+                <p class="guide__tip">
+                  Choose the folder, not the zip file. If Chrome says the manifest is missing, you
+                  picked a folder one level too high or too low.
+                </p>
+              </div>
+              <div class="mock mock--buttons">
+                <span class="mock__btn mock__btn--hit">Load unpacked</span>
+                <span class="mock__btn">Pack extension</span>
+                <span class="mock__btn">Update</span>
+              </div>
+            </li>
+            <li class="guide__step" data-reveal>
+              <span class="guide__n">6</span>
+              <div class="guide__text">
+                <h3>Pin Glyphly and start a post</h3>
+                <p>
+                  Click the puzzle icon next to the address bar and pin <strong>Glyphly</strong> so
+                  it stays in view. Then open LinkedIn, X, Facebook or YouTube and start a post. The
+                  toolbar sits above your text.
+                </p>
+              </div>
+              <div class="mock mock--pin">
+                <span class="mock__url mock__url--short"><span>linkedin.com</span></span>
+                <span class="mock__tool"
+                  ><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                    <path
+                      d="M12.828 6.00096C12.9388 5.68791 12.999 5.35099 12.999 5C12.999 3.34315 11.6559 2 9.99904 2C8.34219 2 6.99904 3.34315 6.99904 5C6.99904 5.35099 7.05932 5.68791 7.17008 6.00096C4.88532 6.0093 3.66601 6.09039 2.87772 6.87868C2.08951 7.66689 2.00836 8.88603 2 11.1704C2.31251 11.06 2.64876 11 2.99904 11C4.6559 11 5.99904 12.3431 5.99904 14C5.99904 15.6569 4.6559 17 2.99904 17C2.64876 17 2.31251 16.94 2 16.8296C2.00836 19.114 2.08951 20.3331 2.87772 21.1213C3.66593 21.9095 4.88508 21.9907 7.16941 21.999C7.05908 21.6865 6.99904 21.3503 6.99904 21C6.99904 19.3431 8.34219 18 9.99904 18C11.6559 18 12.999 19.3431 12.999 21C12.999 21.3503 12.939 21.6865 12.8287 21.999C15.113 21.9907 16.3322 21.9095 17.1204 21.1213C17.9086 20.333 17.9897 19.1137 17.9981 16.829C18.3111 16.9397 18.648 17 18.999 17C20.6559 17 21.999 15.6569 21.999 14C21.999 12.3431 20.6559 11 18.999 11C18.648 11 18.3111 11.0603 17.9981 11.171C17.9897 8.88627 17.9086 7.66697 17.1204 6.87868C16.3321 6.09039 15.1128 6.0093 12.828 6.00096Z"
+                      stroke="currentColor"
+                      stroke-linejoin="round"
+                      stroke-width="1.5"
+                    /></svg
+                ></span>
+                <span class="mock__tool mock__tool--app"
+                  ><img src="assets/icon.png" width="20" height="20" alt=""
+                /></span>
+              </div>
+            </li>
+          </ol>
+          <div class="guide__notes" data-reveal>
+            <div>
+              <span class="guide__note-icon"
+                ><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                  <path
+                    d="M20.0092 2V5.13219C20.0092 5.42605 19.6418 5.55908 19.4537 5.33333C17.6226 3.2875 14.9617 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                  /></svg
+              ></span>
+              <p>
+                <strong>Updating.</strong> Download the new zip, unzip it over the old folder, then
+                click the reload icon on Glyphly’s card in <code>chrome://extensions</code>.
+              </p>
+            </div>
+            <div>
+              <span class="guide__note-icon"
+                ><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                  <path
+                    d="M13.9248 21H10.0752C5.44476 21 3.12955 21 2.27636 19.4939C1.42317 17.9879 2.60736 15.9914 4.97574 11.9985L6.90057 8.75333C9.17559 4.91778 10.3131 3 12 3C13.6869 3 14.8244 4.91777 17.0994 8.75332L19.0243 11.9985C21.3926 15.9914 22.5768 17.9879 21.7236 19.4939C20.8704 21 18.5552 21 13.9248 21Z"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M12 9V13"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M12.125 16.75H12M12.25 16.75C12.25 16.8881 12.1381 17 12 17C11.8619 17 11.75 16.8881 11.75 16.75C11.75 16.6119 11.8619 16.5 12 16.5C12.1381 16.5 12.25 16.6119 12.25 16.75Z"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                  /></svg
+              ></span>
+              <p>
+                <strong>A warning when Chrome starts?</strong> Chrome reminds you about Developer
+                mode extensions now and then. Close it to keep Glyphly on.
+              </p>
+            </div>
           </div>
         </div>
       </section>
