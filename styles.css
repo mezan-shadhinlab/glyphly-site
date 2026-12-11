@@ -1486,6 +1486,48 @@ a {
   margin-left: auto;
 }
 
+/* Maker card: who builds Glyphly, with the company's contact details */
+.maker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+  margin-bottom: 24px;
+  padding: 22px 28px;
+  border-radius: var(--r-panel);
+  background: var(--tint);
+}
+
+.maker__logo {
+  flex: none;
+}
+
+.maker__text {
+  flex: 1 1 280px;
+  color: var(--text-2);
+}
+
+.maker__title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.maker__contact {
+  font-style: normal;
+  line-height: 1.6;
+  text-align: right;
+}
+
+.maker__contact a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.maker__contact a:hover {
+  color: var(--text);
+}
+
 /* Legal pages */
 
 .legal {
@@ -1662,6 +1704,10 @@ a {
 
   .footer__note {
     margin-left: 0;
+  }
+
+  .maker__contact {
+    text-align: left;
   }
 }
 
