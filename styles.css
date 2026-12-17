@@ -1135,7 +1135,7 @@ a {
   color: var(--muted);
 }
 
-/* Store buttons: the visitor's own browser comes first, the other is a quieter second choice. */
+/* Store buttons: each visitor sees only the button for their own browser; others see both. */
 
 .store {
   display: flex;
@@ -1144,8 +1144,17 @@ a {
   gap: 12px;
 }
 
-.store[data-browser='edge'] [data-store-link='edge'] {
-  order: -1;
+.store[data-browser='edge'] [data-store-link='chrome'],
+.store[data-browser='chrome'] [data-store-link='edge'] {
+  display: none;
+}
+
+.btn__logo {
+  flex: none;
+  box-sizing: content-box;
+  padding: 3px;
+  border-radius: 50%;
+  background: #fff;
 }
 
 .cta__main .store {

@@ -63,24 +63,47 @@
                 data-store-link="chrome"
                 role="button"
                 tabindex="0"
-                ><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
-                  <path
-                    d="M12 5v14M5 12h14"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="1.8"
-                  /></svg
+                ><svg
+                  class="btn__logo"
+                  viewBox="0 0 48 48"
+                  width="22"
+                  height="22"
+                  aria-hidden="true"
+                >
+                  <path d="M24 24L6.68 14.00A20 20 0 0 1 41.32 14.00Z" fill="#ea4335" />
+                  <path d="M24 24L41.32 14.00A20 20 0 0 1 24.00 44.00Z" fill="#fbbc04" />
+                  <path d="M24 24L24.00 44.00A20 20 0 0 1 6.68 14.00Z" fill="#34a853" />
+                  <circle cx="24" cy="24" r="10.5" fill="#fff" />
+                  <circle cx="24" cy="24" r="8" fill="#4285f4" /></svg
                 ><span>Add to Chrome</span></a
               >
               <a class="btn btn--primary btn--lg" data-store-link="edge" role="button" tabindex="0"
-                ><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                ><svg
+                  class="btn__logo"
+                  viewBox="0 0 48 48"
+                  width="22"
+                  height="22"
+                  aria-hidden="true"
+                >
+                  <defs>
+                    <linearGradient
+                      id="eg1"
+                      x1="6"
+                      y1="10"
+                      x2="42"
+                      y2="40"
+                      gradientUnits="userSpaceOnUse"
+                    >
+                      <stop offset="0" stop-color="#0c59a4" />
+                      <stop offset=".55" stop-color="#2fb7d8" />
+                      <stop offset="1" stop-color="#4ddc9b" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="24" cy="24" r="20" fill="url(#eg1)" />
                   <path
-                    d="M12 5v14M5 12h14"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="1.8"
+                    d="M10 28c1-8 8-13 15-12 7 1 11 6 10 12H18c0 3 3 5 7 5 3 0 6-1 8-3l3 3c-3 4-8 6-13 6-8 0-14-5-13-11z"
+                    fill="#fff"
+                    fill-opacity=".92"
                   /></svg
                 ><span>Add to Edge</span></a
               >
@@ -1488,14 +1511,18 @@ Which one did you learn the hard way?</textarea>
                   data-store-link="chrome"
                   role="button"
                   tabindex="0"
-                  ><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
-                    <path
-                      d="M12 5v14M5 12h14"
-                      stroke="currentColor"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="1.8"
-                    /></svg
+                  ><svg
+                    class="btn__logo"
+                    viewBox="0 0 48 48"
+                    width="22"
+                    height="22"
+                    aria-hidden="true"
+                  >
+                    <path d="M24 24L6.68 14.00A20 20 0 0 1 41.32 14.00Z" fill="#ea4335" />
+                    <path d="M24 24L41.32 14.00A20 20 0 0 1 24.00 44.00Z" fill="#fbbc04" />
+                    <path d="M24 24L24.00 44.00A20 20 0 0 1 6.68 14.00Z" fill="#34a853" />
+                    <circle cx="24" cy="24" r="10.5" fill="#fff" />
+                    <circle cx="24" cy="24" r="8" fill="#4285f4" /></svg
                   ><span>Add to Chrome</span></a
                 >
                 <a
@@ -1503,13 +1530,32 @@ Which one did you learn the hard way?</textarea>
                   data-store-link="edge"
                   role="button"
                   tabindex="0"
-                  ><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                  ><svg
+                    class="btn__logo"
+                    viewBox="0 0 48 48"
+                    width="22"
+                    height="22"
+                    aria-hidden="true"
+                  >
+                    <defs>
+                      <linearGradient
+                        id="eg2"
+                        x1="6"
+                        y1="10"
+                        x2="42"
+                        y2="40"
+                        gradientUnits="userSpaceOnUse"
+                      >
+                        <stop offset="0" stop-color="#0c59a4" />
+                        <stop offset=".55" stop-color="#2fb7d8" />
+                        <stop offset="1" stop-color="#4ddc9b" />
+                      </linearGradient>
+                    </defs>
+                    <circle cx="24" cy="24" r="20" fill="url(#eg2)" />
                     <path
-                      d="M12 5v14M5 12h14"
-                      stroke="currentColor"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="1.8"
+                      d="M10 28c1-8 8-13 15-12 7 1 11 6 10 12H18c0 3 3 5 7 5 3 0 6-1 8-3l3 3c-3 4-8 6-13 6-8 0-14-5-13-11z"
+                      fill="#fff"
+                      fill-opacity=".92"
                     /></svg
                   ><span>Add to Edge</span></a
                 >
@@ -1987,8 +2033,8 @@ Which one did you learn the hard way?</textarea>
         }
       })();
 
-      // Store buttons: the visitor's own browser comes first. Edge shows Add to Edge, other
-      // Chromium browsers (Chrome, Brave) show Add to Chrome, and anything else sees both.
+      // Store buttons: Edge shows only Add to Edge, other Chromium browsers (Chrome, Brave) show
+      // only Add to Chrome, and anything else (Firefox, Safari, phones) sees both.
       (() => {
         const ua = navigator.userAgent;
         const mobile = /Android|iPhone|iPad|Mobile/.test(ua);
@@ -1998,9 +2044,6 @@ Which one did you learn the hard way?</textarea>
         for (const box of document.querySelectorAll('[data-store]')) {
           box.dataset.browser = browser;
           if (browser === 'other') continue;
-          for (const a of box.querySelectorAll('[data-store-link]')) {
-            if (a.dataset.storeLink !== browser) a.classList.replace('btn--primary', 'btn--ghost');
-          }
         }
         const mine = document.querySelector(`[data-store-link="${browser}"]`);
         const cta = document.querySelector('[data-store-cta]');
