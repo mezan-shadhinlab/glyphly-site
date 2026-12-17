@@ -1,5 +1,5 @@
 /*
- * Glyphly landing page. Light only, by design.
+ * Typelumo landing page. Light only, by design.
  *
  * Direction: clean and quiet, so the live demo is the loudest thing on the page.
  * Type: Plus Jakarta Sans 400 to 600, Geist Mono only for codepoints and counts.
@@ -251,6 +251,17 @@ a {
   border-radius: 8px;
 }
 
+/* Wordmark: monospace, "lumo" in the brand indigo, matching docs/brand. */
+.brand__name {
+  font-family: var(--mono);
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.brand__accent {
+  color: var(--accent);
+}
+
 .nav__links {
   display: flex;
   gap: 4px;
@@ -395,8 +406,8 @@ a {
 }
 
 /*
- * The demo copies two real surfaces: LinkedIn's post box with Glyphly's toolbar sitting
- * flush on it (src/features/composer), and Glyphly's feed preview card (src/features/preview).
+ * The demo copies two real surfaces: LinkedIn's post box with Typelumo's toolbar sitting
+ * flush on it (src/features/composer), and Typelumo's feed preview card (src/features/preview).
  * Colours inside the window follow LinkedIn, not the page, so it reads as the real thing.
  */
 .window__body {
@@ -483,7 +494,7 @@ a {
   color: var(--li-muted);
 }
 
-/* Glyphly toolbar, "flush" look: no box, tools sit on the host page. */
+/* Typelumo toolbar, "flush" look: no box, tools sit on the host page. */
 .gt {
   position: relative;
   display: flex;
@@ -1486,7 +1497,7 @@ a {
   margin-left: auto;
 }
 
-/* Maker card: who builds Glyphly, with the company's contact details */
+/* Maker card: who builds Typelumo, with the company's contact details */
 .maker {
   display: flex;
   flex-wrap: wrap;
