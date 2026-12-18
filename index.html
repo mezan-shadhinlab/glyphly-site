@@ -43,7 +43,7 @@
           <a href="#how">How it works</a>
           <a href="#faq">FAQ</a>
         </nav>
-        <a class="btn btn--primary btn--nav" href="#get" data-store-cta>Get the extension</a>
+        <a class="btn btn--primary btn--nav" href="#get" data-store-cta>Add to your browser</a>
       </div>
     </header>
 
@@ -56,31 +56,18 @@
             words, pick a style, and post.
           </p>
           <div class="actions enter" style="--d: 160ms">
-            <!-- Store buttons: when a listing is live, add its URL as the href of the matching button (and target="_blank" rel="noopener"). -->
-            <div class="store" data-store>
-              <a
-                class="btn btn--primary btn--lg"
-                data-store-link="chrome"
-                role="button"
-                tabindex="0"
-                ><svg
-                  class="btn__logo"
-                  viewBox="0 0 48 48"
-                  width="22"
-                  height="22"
-                  aria-hidden="true"
-                >
-                  <path d="M24 24L6.68 14.00A20 20 0 0 1 41.32 14.00Z" fill="#ea4335" />
-                  <path d="M24 24L41.32 14.00A20 20 0 0 1 24.00 44.00Z" fill="#fbbc04" />
-                  <path d="M24 24L24.00 44.00A20 20 0 0 1 6.68 14.00Z" fill="#34a853" />
-                  <circle cx="24" cy="24" r="10.5" fill="#fff" />
-                  <circle cx="24" cy="24" r="8" fill="#4285f4" /></svg
-                ><span>Add to Chrome</span></a
-              >
-              <a class="btn btn--primary btn--lg" data-store-link="edge" role="button" tabindex="0"
-                ><img class="btn__logo" src="assets/edge.png" width="22" height="22" alt="" /><span
-                  >Add to Edge</span
-                ></a
+            <!-- Store button: the listing URLs go in STORE_URLS in the script at the bottom of this file. -->
+            <div class="store">
+              <a class="btn btn--primary btn--lg" data-store-link role="button" tabindex="0"
+                ><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                  <path
+                    d="M12 5v14M5 12h14"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.8"
+                  /></svg
+                ><span>Add to your browser</span></a
               >
             </div>
             <a class="btn btn--ghost btn--lg" href="#demo-text">Try the demo</a>
@@ -1158,8 +1145,8 @@ Which one did you learn the hard way?</textarea>
               <span class="step__n">Step 1</span>
               <h3>Add it from the store</h3>
               <p>
-                Click Add to Chrome or Add to Edge and confirm. Brave uses the Chrome Web Store. No
-                account needed.
+                Click Add to your browser and confirm. It opens the store for your browser, Chrome,
+                Edge or Brave. No account needed.
               </p>
             </li>
             <li data-reveal>
@@ -1480,38 +1467,17 @@ Which one did you learn the hard way?</textarea>
                 Free for Chrome, Edge and Brave on desktop. One click from the store, and it keeps
                 itself up to date.
               </p>
-              <div class="store" data-store>
-                <a
-                  class="btn btn--primary btn--lg"
-                  data-store-link="chrome"
-                  role="button"
-                  tabindex="0"
-                  ><svg
-                    class="btn__logo"
-                    viewBox="0 0 48 48"
-                    width="22"
-                    height="22"
-                    aria-hidden="true"
-                  >
-                    <path d="M24 24L6.68 14.00A20 20 0 0 1 41.32 14.00Z" fill="#ea4335" />
-                    <path d="M24 24L41.32 14.00A20 20 0 0 1 24.00 44.00Z" fill="#fbbc04" />
-                    <path d="M24 24L24.00 44.00A20 20 0 0 1 6.68 14.00Z" fill="#34a853" />
-                    <circle cx="24" cy="24" r="10.5" fill="#fff" />
-                    <circle cx="24" cy="24" r="8" fill="#4285f4" /></svg
-                  ><span>Add to Chrome</span></a
-                >
-                <a
-                  class="btn btn--primary btn--lg"
-                  data-store-link="edge"
-                  role="button"
-                  tabindex="0"
-                  ><img
-                    class="btn__logo"
-                    src="assets/edge.png"
-                    width="22"
-                    height="22"
-                    alt=""
-                  /><span>Add to Edge</span></a
+              <div class="store">
+                <a class="btn btn--primary btn--lg" data-store-link role="button" tabindex="0"
+                  ><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                    <path
+                      d="M12 5v14M5 12h14"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.8"
+                    /></svg
+                  ><span>Add to your browser</span></a
                 >
               </div>
               <p class="cta__meta">Brave installs from the Chrome Web Store.</p>
@@ -1987,28 +1953,18 @@ Which one did you learn the hard way?</textarea>
         }
       })();
 
-      // Store buttons: Edge shows only Add to Edge, other Chromium browsers (Chrome, Brave) show
-      // only Add to Chrome, and anything else (Firefox, Safari, phones) sees both.
+      // Store button: one generic "Add to your browser" button that opens the right store.
+      // Fill in the two listing URLs when they are live. Edge goes to Microsoft Edge Add-ons,
+      // every other browser (Chrome, Brave) to the Chrome Web Store. Empty means no link yet.
       (() => {
-        const ua = navigator.userAgent;
-        const mobile = /Android|iPhone|iPad|Mobile/.test(ua);
-        const edge = /\bEdg(e|A|iOS)?\//.test(ua);
-        const chromium = /\bChrome\//.test(ua) && !edge;
-        const browser = mobile ? 'other' : edge ? 'edge' : chromium ? 'chrome' : 'other';
-        for (const box of document.querySelectorAll('[data-store]')) {
-          box.dataset.browser = browser;
-          if (browser === 'other') continue;
-        }
-        const mine = document.querySelector(`[data-store-link="${browser}"]`);
-        const cta = document.querySelector('[data-store-cta]');
-        if (mine && cta) {
-          const url = mine.getAttribute('href');
-          cta.href = url || '#get';
-          if (url) {
-            cta.target = '_blank';
-            cta.rel = 'noopener';
-          }
-          cta.textContent = browser === 'edge' ? 'Add to Edge' : 'Add to Chrome';
+        const STORE_URLS = { chrome: '', edge: '' };
+        const edge = /\bEdg(e|A|iOS)?\//.test(navigator.userAgent);
+        const url = edge ? STORE_URLS.edge : STORE_URLS.chrome;
+        for (const a of document.querySelectorAll('[data-store-link], [data-store-cta]')) {
+          if (!url) continue;
+          a.href = url;
+          a.target = '_blank';
+          a.rel = 'noopener';
         }
       })();
 

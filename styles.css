@@ -1135,24 +1135,13 @@ a {
   color: var(--muted);
 }
 
-/* Store buttons: each visitor sees only the button for their own browser; others see both. */
+/* Store button: one generic "Add to your browser" button */
 
 .store {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 12px;
-}
-
-.store[data-browser='edge'] [data-store-link='chrome'],
-.store[data-browser='chrome'] [data-store-link='edge'] {
-  display: none;
-}
-
-.btn__logo {
-  flex: none;
-  width: 22px;
-  height: 22px;
 }
 
 .cta__main .store {
