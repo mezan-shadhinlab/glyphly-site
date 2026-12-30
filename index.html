@@ -6,7 +6,7 @@
     <title>Typelumo: bold, italic and lists for LinkedIn, X, Facebook and YouTube</title>
     <meta
       name="description"
-      content="Bold, italic, lists and 30 font styles right in the post box on LinkedIn, X, Facebook and YouTube. Your text never leaves your browser."
+      content="Bold, italic, lists and 41 font styles right in the post box on LinkedIn, X, Facebook and YouTube. Your text never leaves your browser."
     />
     <meta name="color-scheme" content="light" />
     <meta
@@ -15,9 +15,12 @@
     />
     <meta
       property="og:description"
-      content="Bold, italic, lists and 30 font styles right in the post box on LinkedIn, X, Facebook and YouTube."
+      content="Bold, italic, lists and 41 font styles right in the post box on LinkedIn, X, Facebook and YouTube."
     />
-    <meta property="og:image" content="assets/og.png?v=aa1" />
+    <meta
+      property="og:image"
+      content="https://mezan-shadhinlab.github.io/glyphly-site/assets/og.png?v=aa1"
+    />
     <link rel="icon" href="favicon.png?v=aa1" type="image/png" />
     <link
       rel="preload"
@@ -780,7 +783,7 @@ Which one did you learn the hard way?</textarea>
                     stroke-width="1.5"
                   /></svg
               ></span>
-              <h3>30 font styles</h3>
+              <h3>41 font styles</h3>
               <p>Bold, italic, script, monospace and more. Pick a sans or serif look for each.</p>
             </li>
             <li class="feature" data-reveal>
@@ -945,7 +948,7 @@ Which one did you learn the hard way?</textarea>
       <section class="section section--tint" id="styles" aria-labelledby="styles-title">
         <div class="wrap">
           <header class="section__head" data-reveal>
-            <h2 id="styles-title">30 styles, made of Unicode letters</h2>
+            <h2 id="styles-title">41 styles, made of Unicode letters</h2>
             <p>
               Each style swaps your letters for their Unicode twins, so they look the same in the
               feed, in comments and on phones.
@@ -1145,8 +1148,8 @@ Which one did you learn the hard way?</textarea>
               <span class="step__n">Step 1</span>
               <h3>Add it from the store</h3>
               <p>
-                Click Add to your browser and confirm. It opens the store for your browser, Chrome,
-                Edge or Brave. No account needed.
+                Click Add to your browser and confirm. It opens the Chrome Web Store, which works in
+                Chrome, Edge and Brave. No account needed.
               </p>
             </li>
             <li data-reveal>
@@ -1310,7 +1313,8 @@ Which one did you learn the hard way?</textarea>
               <div class="faq__body">
                 <p>
                   LinkedIn, X, Facebook and YouTube (including YouTube Studio), in the post box and
-                  in comments. More sites are coming once we have tested them properly.
+                  in comments. X, Facebook and YouTube are in beta. More sites are coming once we
+                  have tested them properly.
                 </p>
               </div>
             </details>
@@ -1336,9 +1340,9 @@ Which one did you learn the hard way?</textarea>
               </summary>
               <div class="faq__body">
                 <p>
-                  Chrome, Edge and Brave on desktop. Add it from the Chrome Web Store (Chrome and
-                  Brave) or Microsoft Edge Add-ons (Edge). You can also write in Typelumo’s own
-                  editor and copy the result anywhere.
+                  Chrome, Edge and Brave on desktop. Add it from the Chrome Web Store, which works
+                  in all three. You can also write in Typelumo’s own editor and copy the result
+                  anywhere.
                 </p>
               </div>
             </details>
@@ -1365,7 +1369,7 @@ Which one did you learn the hard way?</textarea>
               <div class="faq__body">
                 <p>
                   Screen readers may read styled letters one by one. Use styles for a few words of
-                  emphasis, not whole posts. Typelumo warns you when a post is heavily styled.
+                  emphasis, not whole posts.
                 </p>
               </div>
             </details>
@@ -1473,6 +1477,7 @@ Which one did you learn the hard way?</textarea>
           <address class="maker__contact">
             Shadhin Lab LLC<br />
             11 Broadway, New York, NY 10004, USA<br />
+            <a href="mailto:typelumo@shadhinlab.com">typelumo@shadhinlab.com</a><br />
             <a href="tel:+13474849852">+1 (347) 484-9852</a>
           </address>
         </div>
@@ -1928,7 +1933,7 @@ Which one did you learn the hard way?</textarea>
       (() => {
         const STORE_URLS = { chrome: '', edge: '' };
         const edge = /\bEdg(e|A|iOS)?\//.test(navigator.userAgent);
-        const url = edge ? STORE_URLS.edge : STORE_URLS.chrome;
+        const url = (edge && STORE_URLS.edge) || STORE_URLS.chrome;
         for (const a of document.querySelectorAll('[data-store-link], [data-store-cta]')) {
           if (!url) continue;
           a.href = url;

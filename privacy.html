@@ -20,14 +20,17 @@
     </header>
     <main class="wrap legal">
       <h1>Typelumo privacy policy</h1>
-      <p><em>Effective date: [DATE OF STORE RELEASE] · Last updated: 9 December 2026</em></p>
+      <p><em>Effective date: 30 December 2026 · Last updated: 30 December 2026</em></p>
       <p>
         Typelumo is a browser extension that formats the posts you write on social sites. This
         policy says what Typelumo does with your information. The short version:
         <strong>everything stays in your browser.</strong> Typelumo has no servers, no accounts, no
         analytics and no advertising.
       </p>
-      <p>Typelumo is made by Shadhin Lab LLC (&quot;we&quot;). Questions: [SUPPORT EMAIL].</p>
+      <p>
+        Typelumo is made by Shadhin Lab LLC (&quot;we&quot;). Questions: see
+        <a href="#contact">Contact</a>.
+      </p>
       <h2>What Typelumo stores, and where</h2>
       <p>
         All of it is stored only on your device, inside your browser&#39;s storage for the
@@ -52,7 +55,11 @@
               Drafts and saved posts, with any folders, tags and &quot;Ready&quot; marks you add
             </td>
             <td>Your library of posts</td>
-            <td>Your browser&#39;s IndexedDB, for this extension only</td>
+            <td>
+              Your browser&#39;s IndexedDB, for this extension only. The text of the 20 newest is
+              also kept in the extension storage, so the toolbar and the right-click menu can offer
+              them
+            </td>
           </tr>
           <tr>
             <td>
@@ -64,6 +71,11 @@
               Same as above. We never keep the author&#39;s name, photo, headline or any other
               profile details
             </td>
+          </tr>
+          <tr>
+            <td>The text image you&#39;re making in the Text image screen</td>
+            <td>So you don&#39;t lose it when the popup closes</td>
+            <td>Your browser&#39;s extension storage</td>
           </tr>
           <tr>
             <td>
@@ -80,17 +92,17 @@
           </tr>
           <tr>
             <td>
-              An error log (event names, site names and error codes, never any text you wrote)
+              A list of errors (event names, site names and error codes, never any text you wrote)
             </td>
-            <td>To help us fix problems if you choose to send us a diagnostics copy</td>
-            <td>Your browser&#39;s extension storage, last 200 entries</td>
+            <td>So a problem can be traced on your own computer</td>
+            <td>In memory only, last 200 entries; gone when you close or reload the page</td>
           </tr>
         </tbody>
       </table>
       <p>
-        When the preview shows your name and photo, Typelumo reads them from the site&#39;s own post
-        composer at that moment to draw the card. They are not stored, and the photo is only ever
-        loaded from the site&#39;s own image address.
+        When you open the preview in LinkedIn&#39;s post box, Typelumo reads your name and photo
+        from the page to draw the card. They are not stored. The photo is loaded from LinkedIn&#39;s
+        own image address, the same way the page loads it.
       </p>
       <h2>What Typelumo reads on the sites it supports</h2>
       <p>
@@ -98,30 +110,24 @@
         those sites it reads:
       </p>
       <ul>
-        <li>the text box you are writing in, and the text you select, so it can style it;</li>
+        <li>
+          the text box you are writing in (a post, comment, reply or message) and the text you
+          select, so it can style it, count characters and suggest symbols. If the Typelumo preview
+          or side panel is open, it shows that text too;
+        </li>
         <li>
           the text you paste into a post box, so formatted text from documents keeps its bold and
           italic;
         </li>
         <li>
-          the text and link of a feed post, only when you press &quot;Save to Typelumo&quot; on that
-          post.
+          on LinkedIn, the posts shown in your feed, so it can place a &quot;Save to Typelumo&quot;
+          button on each one. A post&#39;s text and link are kept only when you press that button,
+          and you can turn the button off in Settings.
         </li>
       </ul>
       <p>
-        It does not read your messages, your feed, your contacts or anything else on the page, and
-        it does not track which pages you visit.
-      </p>
-      <h2>What Typelumo sends</h2>
-      <p>
-        Nothing. Typelumo makes no network requests to us or to third parties. It contains no
-        analytics, crash reporting, advertising or tracking code, and no code loaded from the
-        internet.
-      </p>
-      <p>
-        If we ever add an optional feature that needs to send data (for example, connecting your own
-        AI account), it will be off by default, you will have to turn it on yourself, and this
-        policy will be updated first to say exactly what is sent and to whom.
+        All of this happens inside your browser. Typelumo does not read the messages you receive or
+        your contacts, and it does not track which pages you visit.
       </p>
       <h2>Sharing and selling</h2>
       <p>We do not sell, rent, share or transfer your data. We cannot: we never receive it.</p>
@@ -139,11 +145,12 @@
         </li>
         <li>
           <strong
-            >Access to linkedin.com, x.com, twitter.com, facebook.com and youtube.com (including
-            studio.youtube.com):</strong
+            >Access to linkedin.com, x.com, twitter.com, facebook.com (including web.facebook.com)
+            and youtube.com (including studio.youtube.com):</strong
           >
-          to show the toolbar in those sites&#39; post and comment boxes. Typelumo does not run on
-          any other site.
+          to show the toolbar in those sites&#39; post, comment and message boxes, the preview, and
+          LinkedIn&#39;s &quot;Save to Typelumo&quot; button. Typelumo does not run on any other
+          site.
         </li>
       </ul>
       <h2>Your control over your data</h2>
@@ -160,6 +167,17 @@
           from your browser.
         </li>
       </ul>
+      <h2>This website</h2>
+      <p>
+        The Typelumo website sets no cookies and has no analytics. It is hosted on GitHub Pages, and
+        GitHub may log visitors&#39; IP addresses for security, under
+        <a
+          href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+          >GitHub&#39;s privacy statement</a
+        >.
+      </p>
+      <h2>If you contact us</h2>
+      <p>We use your message and contact details only to answer you.</p>
       <h2>Children</h2>
       <p>
         Typelumo is not directed at children under 13 and collects no personal information from
@@ -180,10 +198,9 @@
         extension&#39;s release notes. Material changes will be shown in the extension before they
         take effect.
       </p>
-      <h2>Contact</h2>
-      <p>
-        Shadhin Lab LLC · 11 Broadway, New York, NY 10004, USA · +1 (347) 484-9852 · [SUPPORT EMAIL]
-      </p>
+      <h2 id="contact">Contact</h2>
+      <p><a href="mailto:typelumo@shadhinlab.com">typelumo@shadhinlab.com</a></p>
+      <p>Shadhin Lab LLC · 11 Broadway, New York, NY 10004, USA · +1 (347) 484-9852</p>
     </main>
   </body>
 </html>

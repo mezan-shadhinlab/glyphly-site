@@ -9,4 +9,4 @@ Plain static files, served by GitHub Pages from the root of `main`. The source o
 - `assets/` and `fonts/`: images and the self-hosted fonts (Plus Jakarta Sans and Geist Mono, SIL Open Font License)
 - The design follows the [unslop](https://github.com/heydamir/unslop) process by Damir Sokolovsky (CC BY 4.0).
 
-People install Typelumo from the Chrome Web Store and Microsoft Edge Add-ons, so this repository holds no extension downloads.
+People install Typelumo from the Chrome Web Store, so this repository holds no extension downloads.
