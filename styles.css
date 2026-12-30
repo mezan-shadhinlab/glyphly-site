@@ -8,6 +8,8 @@
  * Motion: one load sequence in the hero, sections fade up once as they scroll in,
  * FAQ answers slide open. Everything respects prefers-reduced-motion.
  * Spacing on a 4px grid. Radii: 8 controls, 12 icon tiles, 16 cards, 24 panels.
+ * When this file changes, raise the ?v= number on its link in all three pages, so browsers
+ * load the new copy.
  */
 @font-face {
   font-family: 'Plus Jakarta Sans';
