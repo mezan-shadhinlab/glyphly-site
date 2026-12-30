@@ -29,7 +29,7 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=2" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -46,7 +46,9 @@
           <a href="#how">How it works</a>
           <a href="#faq">FAQ</a>
         </nav>
-        <a class="btn btn--primary btn--nav" href="#get" data-store-cta>Add to your browser</a>
+        <a class="btn btn--primary btn--nav" data-store-link role="link" aria-disabled="true"
+          ><span>Coming soon to Chrome</span></a
+        >
       </div>
     </header>
 
@@ -59,9 +61,9 @@
             words, pick a style, and post.
           </p>
           <div class="actions enter" style="--d: 160ms">
-            <!-- Store button: the listing URLs go in STORE_URLS in the script at the bottom of this file. -->
+            <!-- Store buttons: they say "Coming soon" until STORE_URL is set in the script at the bottom of this file. -->
             <div class="store">
-              <a class="btn btn--primary btn--lg" data-store-link role="button" tabindex="0"
+              <a class="btn btn--primary btn--lg" data-store-link role="link" aria-disabled="true"
                 ><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
                   <path
                     d="M12 5v14M5 12h14"
@@ -70,7 +72,7 @@
                     stroke-linejoin="round"
                     stroke-width="1.8"
                   /></svg
-                ><span>Add to your browser</span></a
+                ><span>Coming soon to Chrome</span></a
               >
             </div>
             <a class="btn btn--ghost btn--lg" href="#demo-text">Try the demo</a>
@@ -1148,8 +1150,8 @@ Which one did you learn the hard way?</textarea>
               <span class="step__n">Step 1</span>
               <h3>Add it from the store</h3>
               <p>
-                Click Add to your browser and confirm. It opens the Chrome Web Store, which works in
-                Chrome, Edge and Brave. No account needed.
+                Typelumo installs from the Chrome Web Store, which works in Chrome, Edge and Brave.
+                No account needed.
               </p>
             </li>
             <li data-reveal>
@@ -1340,9 +1342,9 @@ Which one did you learn the hard way?</textarea>
               </summary>
               <div class="faq__body">
                 <p>
-                  Chrome, Edge and Brave on desktop. Add it from the Chrome Web Store, which works
-                  in all three. You can also write in Typelumo’s own editor and copy the result
-                  anywhere.
+                  Chrome, Edge and Brave on desktop. It installs from the Chrome Web Store, which
+                  works in all three. You can also write in Typelumo’s own editor and copy the
+                  result anywhere.
                 </p>
               </div>
             </details>
@@ -1438,11 +1440,11 @@ Which one did you learn the hard way?</textarea>
               <img class="cta__icon" src="assets/icon.png?v=aa1" width="56" height="56" alt="" />
               <h2 id="get-title">Style your next post where you write it</h2>
               <p>
-                Free for Chrome, Edge and Brave on desktop. One click from the store, and it keeps
+                Free for Chrome, Edge and Brave on desktop. It installs from the store and keeps
                 itself up to date.
               </p>
               <div class="store">
-                <a class="btn btn--primary btn--lg" data-store-link role="button" tabindex="0"
+                <a class="btn btn--primary btn--lg" data-store-link role="link" aria-disabled="true"
                   ><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
                     <path
                       d="M12 5v14M5 12h14"
@@ -1451,7 +1453,7 @@ Which one did you learn the hard way?</textarea>
                       stroke-linejoin="round"
                       stroke-width="1.8"
                     /></svg
-                  ><span>Add to your browser</span></a
+                  ><span>Coming soon to Chrome</span></a
                 >
               </div>
             </div>
@@ -1927,18 +1929,19 @@ Which one did you learn the hard way?</textarea>
         }
       })();
 
-      // Store button: one generic "Add to your browser" button that opens the right store.
-      // Fill in the two listing URLs when they are live. Edge goes to Microsoft Edge Add-ons,
-      // every other browser (Chrome, Brave) to the Chrome Web Store. Empty means no link yet.
+      // Store buttons: "Coming soon to Chrome" and not clickable until the listing is live.
+      // Then set STORE_URL to the Chrome Web Store link, and every button on the page becomes
+      // "Add to your browser". That store serves Chrome, Edge and Brave.
       (() => {
-        const STORE_URLS = { chrome: '', edge: '' };
-        const edge = /\bEdg(e|A|iOS)?\//.test(navigator.userAgent);
-        const url = (edge && STORE_URLS.edge) || STORE_URLS.chrome;
-        for (const a of document.querySelectorAll('[data-store-link], [data-store-cta]')) {
-          if (!url) continue;
-          a.href = url;
+        const STORE_URL = '';
+        if (!STORE_URL) return;
+        for (const a of document.querySelectorAll('[data-store-link]')) {
+          a.href = STORE_URL;
           a.target = '_blank';
           a.rel = 'noopener';
+          a.removeAttribute('role');
+          a.removeAttribute('aria-disabled');
+          a.querySelector('span').textContent = 'Add to your browser';
         }
       })();
 

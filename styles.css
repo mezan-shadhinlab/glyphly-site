@@ -202,6 +202,20 @@ a {
   background: var(--accent-hover);
 }
 
+/* A store button before the listing is live: it reads as a label, not something to click. */
+.btn--primary[aria-disabled='true'] {
+  border-color: var(--line-strong);
+  background: var(--tint);
+  color: var(--text-2);
+  box-shadow: none;
+  cursor: default;
+  transform: none;
+}
+
+.btn[aria-disabled='true'] svg {
+  display: none;
+}
+
 .btn--ghost {
   border-color: var(--line-strong);
   background: var(--bg);
@@ -1128,7 +1142,7 @@ a {
   color: var(--text-2);
 }
 
-/* Store button: one generic "Add to your browser" button */
+/* Store button: "Coming soon to Chrome", then "Add to your browser" once live */
 
 .store {
   display: flex;
@@ -1536,5 +1550,13 @@ a {
     animation-duration: 1ms !important;
     animation-delay: 0ms !important;
     transition-duration: 1ms !important;
+  }
+}
+
+/* Very small phones: keep the header button on screen. */
+@media (max-width: 360px) {
+  .btn--nav {
+    padding: 0 8px;
+    font-size: 13px;
   }
 }
